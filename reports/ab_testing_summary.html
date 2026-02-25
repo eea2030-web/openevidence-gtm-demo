@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenEvidence · A/B Test Report</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+           background: #f4f6f9; color: #1a1a2e; }
+    .topbar { background: #0f1f40; color: #fff; padding: 14px 32px;
+               display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-size: 16px; font-weight: 700; letter-spacing: .03em; color: #7ecfff; }
+    .topbar-links a { color: #94a3b8; font-size: 13px; text-decoration: none; margin-left: 20px; }
+    .topbar-links a:hover { color: #fff; }
+    .hero { background: linear-gradient(140deg, #0f1f40 0%, #1a3a6e 100%);
+             color: #fff; padding: 36px 32px 32px; }
+    .hero h1 { font-size: 22px; font-weight: 800; margin-bottom: 4px; }
+    .hero p  { color: #94a3b8; font-size: 13px; }
+    .summary-bar { max-width: 1000px; margin: 24px auto 0; padding: 0 24px;
+                    display: flex; gap: 16px; flex-wrap: wrap; }
+    .stat-pill { background: #fff; border-radius: 10px; padding: 14px 20px;
+                  box-shadow: 0 1px 5px rgba(0,0,0,.06); min-width: 140px; }
+    .stat-n { font-size: 28px; font-weight: 800; color: #2563eb; }
+    .stat-l { font-size: 12px; color: #6b7280; margin-top: 2px; font-weight: 600; }
+    .main { max-width: 1000px; margin: 28px auto 80px; padding: 0 24px; }
+    .section-title { font-size: 13px; font-weight: 700; text-transform: uppercase;
+                      letter-spacing: .09em; color: #6b7280; margin-bottom: 20px;
+                      padding-bottom: 8px; border-bottom: 1px solid #e5e7eb; }
+    .exp-card { background: #fff; border-radius: 14px; padding: 22px 26px;
+                 margin-bottom: 24px; box-shadow: 0 1px 6px rgba(0,0,0,.06); }
+    .exp-header { display: flex; align-items: flex-start; justify-content: space-between;
+                   gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+    .page-badge { display: inline-block; font-size: 10px; font-weight: 700;
+                   background: #eff6ff; color: #2563eb; padding: 2px 8px;
+                   border-radius: 999px; text-transform: uppercase; letter-spacing: .06em;
+                   margin-right: 6px; }
+    .exp-name { font-size: 15px; font-weight: 700; color: #0f1f40; }
+    .exp-target { font-size: 13px; color: #9ca3af; }
+    .metrics-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+    .metrics-table th { background: #f8fafc; text-align: left; padding: 8px 12px;
+                         font-size: 11px; font-weight: 700; text-transform: uppercase;
+                         letter-spacing: .07em; color: #6b7280;
+                         border-bottom: 2px solid #e5e7eb; }
+    .metrics-table td { padding: 10px 12px; border-bottom: 1px solid #f3f4f6;
+                         vertical-align: middle; }
+    .metrics-table tr:last-child td { border-bottom: none; }
+    code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 11px; }
+    .how-it-works { background: #fff; border-radius: 12px; padding: 20px 24px;
+                     margin-bottom: 28px; font-size: 13px; color: #374151; line-height: 1.7;
+                     border-left: 4px solid #2563eb; }
+    .page-footer { text-align: right; font-size: 11px; color: #9ca3af;
+                    padding: 12px 24px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span class="logo">OpenEvidence GTM</span>
+    <div class="topbar-links">
+      <a href="gtm_dashboard.html">Dashboard</a>
+      <a href="doctor_index.html">Doctor Index</a>
+    </div>
+  </div>
+  <div class="hero">
+    <h1>A/B Test Performance</h1>
+    <p>Experiment metrics &amp; winner selection · Generated 2026-02-24 21:06</p>
+  </div>
+
+  <div class="summary-bar">
+    <div class="stat-pill">
+      <div class="stat-n">3</div>
+      <div class="stat-l">Experiments</div>
+    </div>
+    <div class="stat-pill">
+      <div class="stat-n" style="color:#d97706">3</div>
+      <div class="stat-l">Running</div>
+    </div>
+    <div class="stat-pill">
+      <div class="stat-n" style="color:#059669">0</div>
+      <div class="stat-l">Concluded</div>
+    </div>
+    <div class="stat-pill">
+      <div class="stat-n">0</div>
+      <div class="stat-l">Total Impressions</div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="how-it-works">
+      <strong>How winner selection works:</strong>
+      Each variant needs ≥ 50 impressions.
+      The variant with a ≥ 20% relative CVR lift is declared winner.
+      Once concluded, <em>all visitors automatically see the winner variant</em>
+      via the <code>/assign_variant</code> endpoint —
+      no rebuild required. Re-run <code>python3 scripts/experiment_analysis.py</code>
+      to check for new winners, or <code>python3 build_all.py</code> to rebuild all pages
+      with the winner variant pre-rendered (marked "Optimized").
+    </div>
+
+    <p class="section-title">Experiments (3)</p>
+    <div class="exp-card">
+  <div class="exp-header">
+    <div>
+      <span class="page-badge">Claim Page</span>
+      <span class="exp-name">Claim Page — CTA Button Text</span>
+      <span class="exp-target">· cta text</span>
+    </div>
+    <div><span style="background:#fef9c3;color:#854d0e;font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.06em">RUNNING · need 50 more/variant</span></div>
+  </div>
+  <div style="font-size:11px;color:#9ca3af;margin-bottom:12px">
+    Experiment ID: <code>claim_page_cta_v1</code> &nbsp;·&nbsp;
+    Min sample: 50/variant &nbsp;·&nbsp;
+    CVR lift threshold: 20%
+  </div>
+  <table class="metrics-table">
+    <thead>
+      <tr>
+        <th>Variant</th>
+        <th>Impressions</th>
+        <th>CTA Clicks (CTR)</th>
+        <th>Claims (CVR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="">
+  <td><strong style="color:#2563eb">Variant A</strong></td>
+  <td>0</td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#2563eb;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#2563eb;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+</tr>
+      <tr style="">
+  <td><strong style="color:#7c3aed">Variant B</strong></td>
+  <td>0</td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#7c3aed;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#7c3aed;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+</tr>
+    </tbody>
+  </table>
+</div>
+<div class="exp-card">
+  <div class="exp-header">
+    <div>
+      <span class="page-badge">Doctor Page</span>
+      <span class="exp-name">Doctor Page — Hero Headline</span>
+      <span class="exp-target">· hero headline</span>
+    </div>
+    <div><span style="background:#fef9c3;color:#854d0e;font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.06em">RUNNING · need 50 more/variant</span></div>
+  </div>
+  <div style="font-size:11px;color:#9ca3af;margin-bottom:12px">
+    Experiment ID: <code>doctor_headline_v1</code> &nbsp;·&nbsp;
+    Min sample: 50/variant &nbsp;·&nbsp;
+    CVR lift threshold: 20%
+  </div>
+  <table class="metrics-table">
+    <thead>
+      <tr>
+        <th>Variant</th>
+        <th>Impressions</th>
+        <th>CTA Clicks (CTR)</th>
+        <th>Claims (CVR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="">
+  <td><strong style="color:#2563eb">Variant A</strong></td>
+  <td>0</td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#2563eb;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#2563eb;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+</tr>
+      <tr style="">
+  <td><strong style="color:#7c3aed">Variant B</strong></td>
+  <td>0</td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#7c3aed;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#7c3aed;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+</tr>
+    </tbody>
+  </table>
+</div>
+<div class="exp-card">
+  <div class="exp-header">
+    <div>
+      <span class="page-badge">Doctor Page</span>
+      <span class="exp-name">Doctor Page — CTA Button Text</span>
+      <span class="exp-target">· cta text</span>
+    </div>
+    <div><span style="background:#fef9c3;color:#854d0e;font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.06em">RUNNING · need 50 more/variant</span></div>
+  </div>
+  <div style="font-size:11px;color:#9ca3af;margin-bottom:12px">
+    Experiment ID: <code>claim_cta_v1</code> &nbsp;·&nbsp;
+    Min sample: 50/variant &nbsp;·&nbsp;
+    CVR lift threshold: 20%
+  </div>
+  <table class="metrics-table">
+    <thead>
+      <tr>
+        <th>Variant</th>
+        <th>Impressions</th>
+        <th>CTA Clicks (CTR)</th>
+        <th>Claims (CVR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="">
+  <td><strong style="color:#2563eb">Variant A</strong></td>
+  <td>0</td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#2563eb;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#2563eb;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+</tr>
+      <tr style="">
+  <td><strong style="color:#7c3aed">Variant B</strong></td>
+  <td>0</td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#7c3aed;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+  <td>0 &nbsp; <div style="display:inline-block;background:#f1f5f9;border-radius:4px;height:8px;width:120px;vertical-align:middle"><div style="background:#7c3aed;border-radius:4px;height:8px;width:0.0%"></div></div> &nbsp;
+      <span style="font-size:11px;color:#6b7280">0.0%</span></td>
+</tr>
+    </tbody>
+  </table>
+</div>
+  </div>
+
+  <p class="page-footer">
+    OpenEvidence GTM Intelligence · Internal use only · 2026-02-24 21:06
+  </p>
+</body>
+</html>

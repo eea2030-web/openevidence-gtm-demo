@@ -1,0 +1,146 @@
+[
+  {
+    "cluster_id": 4,
+    "cluster_title": "Primary Prevention, Aspirin & Statin Deprescribing",
+    "domain": "primary_prevention",
+    "primary_specialty": "Internal Medicine",
+    "n_questions": 27,
+    "cold_email": "Subject: A clinical question your colleagues keep asking about Primary Prevention, Aspirin & Statin Deprescribing\n\nHi Dr. [Name],\n\nWe've been analysing where Internal Medicine physicians face the most clinical uncertainty. One theme keeps surfacing: net-benefit thresholds for aspirin in borderline-risk patients, evidence for statin.\n\nHere's a real question from the field: \"Which patients with statin primary prevention age >75 evidence insufficient derive clear net benefit according to guideline-graded evidence thresholds?\"\n\nMost physicians we've spoken to reach for a search engine — and leave more uncertain than when they started.\n\nOpenEvidence is building a point-of-care evidence layer that synthesises current trial data, guidelines, and edge-case scenarios into a single trusted answer.\n\nWe're in early access and looking for Internal Medicine clinicians who want to help shape it. Honest feedback, no strings attached.\n\nInterested in a 15-minute conversation?\n\n[Your name]\nOpenEvidence · early@openevidence.com",
+    "linkedin_dm": "Hi Dr. [Name] — quick question for an Internal Medicine physician.\n\nHow do you currently handle clinical uncertainty around Primary Prevention, Aspirin & Statin Deprescribing? It's one of the top friction points we're hearing about.\n\nWe're building OpenEvidence to give clinicians a fast, synthesised answer when guidelines aren't enough.\n\nWould love 15 minutes to show you what we're building and get your input.",
+    "landing_page": {
+      "headline": "27 clinical questions. One platform built to answer them.",
+      "subheadline": "Across Internal Medicine, clinicians are asking about Primary Prevention, Aspirin & Statin Deprescribing — and not finding reliable, up-to-date answers. OpenEvidence is changing that."
+    },
+    "doctor_campaign": {
+      "subject": "A pattern in Internal Medicine practice that peers in your cohort are navigating",
+      "cta_text": "See what clinicians like you are asking →",
+      "cta_url": "reports/doctor_pages/Internal_Medicine/{doctor_id}.html"
+    }
+  },
+  {
+    "cluster_id": 5,
+    "cluster_title": "Anticoagulation Duration & Agent Selection in VTE",
+    "domain": "anticoagulation_vte",
+    "primary_specialty": "Cardiology",
+    "n_questions": 22,
+    "cold_email": "Subject: Real-time evidence for Anticoagulation Duration & Agent Selection — early access invite\n\nHi Dr. [Name],\n\nOne of the questions Cardiology physicians ask most: \"How do you adjust anticoagulation dosing in AFib patients with fluctuating renal function?\"\n\nGuideline answers exist — but they rarely account for duration of therapy after unprovoked events, bleeding-versus-recurrence trade-offs, and DOAC. The result is inconsistency, delays, and sub-optimal decisions at the bedside.\n\nWe're building OpenEvidence to fix that: a real-time clinical evidence platform that gives you a trusted, synthesised answer in the time it takes to unlock your phone.\n\nWe're hand-selecting Cardiology physicians for early access and product input. No commitment, no spam — just an invitation to shape something that could genuinely improve how you work.\n\nInterested?\n\n[Your name]\nOpenEvidence · early@openevidence.com",
+    "linkedin_dm": "Hi Dr. [Name],\n\nSaw your Cardiology background — relevant to something we're working on.\n\nWe've documented 22 clinical questions around Anticoagulation Duration & Agent Selection with no reliable real-time answer source.\n\nOpenEvidence is being built to change that. Early access, physician-shaped product.\n\nWorth a quick call this week?",
+    "landing_page": {
+      "headline": "Real-time clinical evidence for Cardiology decisions that matter.",
+      "subheadline": "From Anticoagulation Duration & Agent Selection to complex edge cases — OpenEvidence synthesises current trial data and guidelines into point-of-care decision support."
+    },
+    "doctor_campaign": {
+      "subject": "Evidence update for Cardiology clinicians — decisions around Anticoagulation Duration & Agent Selection",
+      "cta_text": "Explore your personalised evidence brief →",
+      "cta_url": "reports/doctor_pages/Cardiology/{doctor_id}.html"
+    }
+  },
+  {
+    "cluster_id": 3,
+    "cluster_title": "Chest Pain Triage & High-Sensitivity Troponin Algorithms",
+    "domain": "chest_pain_troponin",
+    "primary_specialty": "Emergency Medicine",
+    "n_questions": 19,
+    "cold_email": "Subject: How Emergency Medicine physicians are navigating Chest Pain Triage & High-Sensitivity Troponin right now\n\nHi Dr. [Name],\n\nQuick question: when a case hinges on Chest Pain Triage & High-Sensitivity Troponin, where do you go for the most current evidence?\n\nWe've been mapping real clinical questions from Emergency Medicine physicians across the country. One of the highest-friction areas: clinically meaningful delta thresholds, troponin interpretation in CKD and non-cardiac.\n\nA real question we keep seeing: \"In which patient subgroups does hs-troponin chest pain rule-out delta timing HEART score uncertainty carry a meaningful net benefit over conservative management?\"\n\nOpenEvidence is being built to surface synthesized, up-to-date evidence for exactly this kind of decision — fast, at the point of care, without the noise of a generic search.\n\nWe're inviting a small group of Emergency Medicine physicians to shape the product before we open broadly. No spam, no commitment — just early access and a voice in what we build.\n\nWorth 15 minutes?\n\n[Your name]\nOpenEvidence · early@openevidence.com",
+    "linkedin_dm": "Hi Dr. [Name] — I came across your Emergency Medicine work and wanted to reach out directly.\n\nWe're mapping where clinicians face the most evidence gaps. One of the highest-signal areas in Emergency Medicine right now: Chest Pain Triage & High-Sensitivity Troponin.\n\nA question we keep hearing: \"In which patient subgroups does hs-troponin chest pain rule-out delta timing HEART score uncertainty carry a meaningful net benefit over conservative management?\"\n\nWe're building point-of-care decision support for exactly this — and looking for Emergency Medicine physicians to give early feedback.\n\nWould you be open to a 15-minute call?",
+    "landing_page": {
+      "headline": "The evidence you need — when Chest Pain Triage & High-Sensitivity Troponin can't wait.",
+      "subheadline": "OpenEvidence gives Emergency Medicine physicians real-time, synthesised guidance on clinically meaningful delta thresholds, troponin interpretation in CKD and non-cardiac. No search noise. No outdated guidelines. Just the answer."
+    },
+    "doctor_campaign": {
+      "subject": "Colleagues from your training era are revisiting Chest Pain Triage & High-Sensitivity Troponin",
+      "cta_text": "View your peer-informed profile →",
+      "cta_url": "reports/doctor_pages/Emergency_Medicine/{doctor_id}.html"
+    }
+  },
+  {
+    "cluster_id": 7,
+    "cluster_title": "SGLT2 Inhibitors & CKD Pharmacotherapy",
+    "domain": "ckd_sglt2",
+    "primary_specialty": "Oncology",
+    "n_questions": 19,
+    "cold_email": "Subject: A clinical question your colleagues keep asking about SGLT2 Inhibitors & CKD Pharmacotherapy\n\nHi Dr. [Name],\n\nWe've been analysing where Oncology physicians face the most clinical uncertainty. One theme keeps surfacing: SGLT2 initiation thresholds in non-diabetic CKD, eGFR cutoffs for renal.\n\nHere's a real question from the field: \"In which patient subgroups does evidence most strongly support ctDNA limitations early-stage monitoring screening evidence insufficient?\"\n\nMost physicians we've spoken to reach for a search engine — and leave more uncertain than when they started.\n\nOpenEvidence is building a point-of-care evidence layer that synthesises current trial data, guidelines, and edge-case scenarios into a single trusted answer.\n\nWe're in early access and looking for Oncology clinicians who want to help shape it. Honest feedback, no strings attached.\n\nInterested in a 15-minute conversation?\n\n[Your name]\nOpenEvidence · early@openevidence.com",
+    "linkedin_dm": "Hi Dr. [Name] — quick question for an Oncology physician.\n\nHow do you currently handle clinical uncertainty around SGLT2 Inhibitors & CKD Pharmacotherapy? It's one of the top friction points we're hearing about.\n\nWe're building OpenEvidence to give clinicians a fast, synthesised answer when guidelines aren't enough.\n\nWould love 15 minutes to show you what we're building and get your input.",
+    "landing_page": {
+      "headline": "19 clinical questions. One platform built to answer them.",
+      "subheadline": "Across Oncology, clinicians are asking about SGLT2 Inhibitors & CKD Pharmacotherapy — and not finding reliable, up-to-date answers. OpenEvidence is changing that."
+    },
+    "doctor_campaign": {
+      "subject": "A pattern in Oncology practice that peers in your cohort are navigating",
+      "cta_text": "See what clinicians like you are asking →",
+      "cta_url": "reports/doctor_pages/Oncology/{doctor_id}.html"
+    }
+  },
+  {
+    "cluster_id": 1,
+    "cluster_title": "Lipid Management, Novel Risk Markers & Statin Alternatives",
+    "domain": "lipids_prevention",
+    "primary_specialty": "Cardiology",
+    "n_questions": 12,
+    "cold_email": "Subject: A clinical question your colleagues keep asking about Lipid Management, Novel Risk Markers\n\nHi Dr. [Name],\n\nWe've been analysing where Cardiology physicians face the most clinical uncertainty. One theme keeps surfacing: LDL targets in very-high-risk statin-intolerant patients, clinical utility of Lp(a).\n\nHere's a real question from the field: \"Which patients with when to use coronary calcium when statin decision uncertain derive clear net benefit according to guideline-graded evidence thresholds?\"\n\nMost physicians we've spoken to reach for a search engine — and leave more uncertain than when they started.\n\nOpenEvidence is building a point-of-care evidence layer that synthesises current trial data, guidelines, and edge-case scenarios into a single trusted answer.\n\nWe're in early access and looking for Cardiology clinicians who want to help shape it. Honest feedback, no strings attached.\n\nInterested in a 15-minute conversation?\n\n[Your name]\nOpenEvidence · early@openevidence.com",
+    "linkedin_dm": "Hi Dr. [Name] — quick question for a Cardiology physician.\n\nHow do you currently handle clinical uncertainty around Lipid Management, Novel Risk Markers? It's one of the top friction points we're hearing about.\n\nWe're building OpenEvidence to give clinicians a fast, synthesised answer when guidelines aren't enough.\n\nWould love 15 minutes to show you what we're building and get your input.",
+    "landing_page": {
+      "headline": "12 clinical questions. One platform built to answer them.",
+      "subheadline": "Across Cardiology, clinicians are asking about Lipid Management, Novel Risk Markers — and not finding reliable, up-to-date answers. OpenEvidence is changing that."
+    },
+    "doctor_campaign": {
+      "subject": "A pattern in Cardiology practice that peers in your cohort are navigating",
+      "cta_text": "See what clinicians like you are asking →",
+      "cta_url": "reports/doctor_pages/Cardiology/{doctor_id}.html"
+    }
+  },
+  {
+    "cluster_id": 2,
+    "cluster_title": "Cancer Screening Cessation & ctDNA Clinical Utility in Active Malignancy",
+    "domain": "cancer_surveillance",
+    "primary_specialty": "Oncology",
+    "n_questions": 12,
+    "cold_email": "Subject: Real-time evidence for Cancer Screening Cessation & ctDNA Clinical — early access invite\n\nHi Dr. [Name],\n\nOne of the questions Oncology physicians ask most: \"What is the clinical utility of ctDNA testing in the absence of radiographic disease?\"\n\nGuideline answers exist — but they rarely account for evidence-based criteria for stopping routine screening in patients with advanced. The result is inconsistency, delays, and sub-optimal decisions at the bedside.\n\nWe're building OpenEvidence to fix that: a real-time clinical evidence platform that gives you a trusted, synthesised answer in the time it takes to unlock your phone.\n\nWe're hand-selecting Oncology physicians for early access and product input. No commitment, no spam — just an invitation to shape something that could genuinely improve how you work.\n\nInterested?\n\n[Your name]\nOpenEvidence · early@openevidence.com",
+    "linkedin_dm": "Hi Dr. [Name],\n\nSaw your Oncology background — relevant to something we're working on.\n\nWe've documented 12 clinical questions around Cancer Screening Cessation & ctDNA Clinical with no reliable real-time answer source.\n\nOpenEvidence is being built to change that. Early access, physician-shaped product.\n\nWorth a quick call this week?",
+    "landing_page": {
+      "headline": "Real-time clinical evidence for Oncology decisions that matter.",
+      "subheadline": "From Cancer Screening Cessation & ctDNA Clinical to complex edge cases — OpenEvidence synthesises current trial data and guidelines into point-of-care decision support."
+    },
+    "doctor_campaign": {
+      "subject": "Evidence update for Oncology clinicians — decisions around Cancer Screening Cessation & ctDNA Clinical",
+      "cta_text": "Explore your personalised evidence brief →",
+      "cta_url": "reports/doctor_pages/Oncology/{doctor_id}.html"
+    }
+  },
+  {
+    "cluster_id": 6,
+    "cluster_title": "Anticoagulation Duration & Agent Selection in VTE",
+    "domain": "anticoagulation_vte",
+    "primary_specialty": "Cardiology",
+    "n_questions": 10,
+    "cold_email": "Subject: How Cardiology physicians are navigating Anticoagulation Duration & Agent Selection right now\n\nHi Dr. [Name],\n\nQuick question: when a case hinges on Anticoagulation Duration & Agent Selection, where do you go for the most current evidence?\n\nWe've been mapping real clinical questions from Cardiology physicians across the country. One of the highest-friction areas: duration of therapy after unprovoked events, bleeding-versus-recurrence trade-offs, and DOAC.\n\nA real question we keep seeing: \"When does coronary calcium scoring add value beyond traditional risk calculators?\"\n\nOpenEvidence is being built to surface synthesized, up-to-date evidence for exactly this kind of decision — fast, at the point of care, without the noise of a generic search.\n\nWe're inviting a small group of Cardiology physicians to shape the product before we open broadly. No spam, no commitment — just early access and a voice in what we build.\n\nWorth 15 minutes?\n\n[Your name]\nOpenEvidence · early@openevidence.com",
+    "linkedin_dm": "Hi Dr. [Name] — I came across your Cardiology work and wanted to reach out directly.\n\nWe're mapping where clinicians face the most evidence gaps. One of the highest-signal areas in Cardiology right now: Anticoagulation Duration & Agent Selection.\n\nA question we keep hearing: \"When does coronary calcium scoring add value beyond traditional risk calculators?\"\n\nWe're building point-of-care decision support for exactly this — and looking for Cardiology physicians to give early feedback.\n\nWould you be open to a 15-minute call?",
+    "landing_page": {
+      "headline": "The evidence you need — when Anticoagulation Duration & Agent Selection can't wait.",
+      "subheadline": "OpenEvidence gives Cardiology physicians real-time, synthesised guidance on duration of therapy after unprovoked events, bleeding-versus-recurrence trade-offs, and DOAC. No search noise. No outdated guidelines. Just the answer."
+    },
+    "doctor_campaign": {
+      "subject": "Colleagues from your training era are revisiting Anticoagulation Duration & Agent Selection",
+      "cta_text": "View your peer-informed profile →",
+      "cta_url": "reports/doctor_pages/Cardiology/{doctor_id}.html"
+    }
+  },
+  {
+    "cluster_id": 0,
+    "cluster_title": "SGLT2 Inhibitors & CKD Pharmacotherapy in CKD",
+    "domain": "ckd_sglt2",
+    "primary_specialty": "Internal Medicine",
+    "n_questions": 7,
+    "cold_email": "Subject: How Internal Medicine physicians are navigating SGLT2 Inhibitors & CKD Pharmacotherapy right now\n\nHi Dr. [Name],\n\nQuick question: when a case hinges on SGLT2 Inhibitors & CKD Pharmacotherapy, where do you go for the most current evidence?\n\nWe've been mapping real clinical questions from Internal Medicine physicians across the country. One of the highest-friction areas: SGLT2 initiation thresholds in non-diabetic CKD, eGFR cutoffs for renal.\n\nA real question we keep seeing: \"Should SGLT2 inhibitors be started in CKD patients with preserved eGFR but significant albuminuria?\"\n\nOpenEvidence is being built to surface synthesized, up-to-date evidence for exactly this kind of decision — fast, at the point of care, without the noise of a generic search.\n\nWe're inviting a small group of Internal Medicine physicians to shape the product before we open broadly. No spam, no commitment — just early access and a voice in what we build.\n\nWorth 15 minutes?\n\n[Your name]\nOpenEvidence · early@openevidence.com",
+    "linkedin_dm": "Hi Dr. [Name] — I came across your Internal Medicine work and wanted to reach out directly.\n\nWe're mapping where clinicians face the most evidence gaps. One of the highest-signal areas in Internal Medicine right now: SGLT2 Inhibitors & CKD Pharmacotherapy.\n\nA question we keep hearing: \"Should SGLT2 inhibitors be started in CKD patients with preserved eGFR but significant albuminuria?\"\n\nWe're building point-of-care decision support for exactly this — and looking for Internal Medicine physicians to give early feedback.\n\nWould you be open to a 15-minute call?",
+    "landing_page": {
+      "headline": "The evidence you need — when SGLT2 Inhibitors & CKD Pharmacotherapy can't wait.",
+      "subheadline": "OpenEvidence gives Internal Medicine physicians real-time, synthesised guidance on SGLT2 initiation thresholds in non-diabetic CKD, eGFR cutoffs for renal. No search noise. No outdated guidelines. Just the answer."
+    },
+    "doctor_campaign": {
+      "subject": "Colleagues from your training era are revisiting SGLT2 Inhibitors & CKD Pharmacotherapy",
+      "cta_text": "View your peer-informed profile →",
+      "cta_url": "reports/doctor_pages/Internal_Medicine/{doctor_id}.html"
+    }
+  }
+]

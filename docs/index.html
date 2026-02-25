@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenEvidence · Peer Intelligence Profiles</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+           background: #f4f6f9; color: #1a1a2e; line-height: 1.6; }
+    .topbar { background: #0f1f40; color: #fff; padding: 14px 32px;
+               display: flex; align-items: center; justify-content: space-between; }
+    .logo   { font-size: 16px; font-weight: 700; letter-spacing: .03em; color: #7ecfff; }
+    .topbar-cta { background: #2563eb; color: #fff; padding: 8px 18px;
+                  border-radius: 6px; font-size: 13px; font-weight: 600; text-decoration: none; }
+    .hero { background: linear-gradient(140deg, #0f1f40 0%, #1a3a6e 100%);
+             color: #fff; padding: 48px 32px; text-align: center; }
+    .hero h1 { font-size: clamp(20px,3vw,32px); font-weight: 800; margin-bottom: 12px; }
+    .hero p  { color: #c8d9f0; font-size: 15px; max-width: 560px; margin: 0 auto; }
+    .notice { max-width: 900px; margin: 24px auto; padding: 0 24px; }
+    .notice-inner { background: #fffbeb; border: 1px solid #fde68a; border-radius: 10px;
+                     padding: 14px 18px; font-size: 13px; color: #92400e; line-height: 1.6; }
+    .notice-inner strong { color: #78350f; }
+    .content { max-width: 1100px; margin: 0 auto; padding: 32px 24px 80px; }
+    .specialty-group { margin-bottom: 48px; }
+    .specialty-heading { font-size: 18px; font-weight: 700; margin-bottom: 20px;
+                          padding-bottom: 10px; border-bottom: 2px solid #e5e7eb; }
+    .doctor-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(230px,1fr)); gap: 16px; }
+    .doctor-card { background: #fff; border-radius: 12px; padding: 18px; border-top: 3px solid;
+                    box-shadow: 0 1px 6px rgba(0,0,0,.05); text-decoration: none; color: inherit;
+                    transition: box-shadow .15s, transform .1s; display: block; }
+    .doctor-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.1); transform: translateY(-2px); }
+    .dc-avatar { width: 44px; height: 44px; border-radius: 50%; font-size: 16px; font-weight: 800;
+                  display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+    .dc-name { font-size: 15px; font-weight: 700; color: #0f1f40; margin-bottom: 3px; }
+    .dc-meta { font-size: 12px; color: #6b7280; margin-bottom: 4px; }
+    .dc-tag { display: inline-block; font-size: 10px; font-weight: 600; background: #f1f5f9;
+               color: #475569; padding: 2px 8px; border-radius: 999px; margin: 2px 2px 2px 0; }
+    .page-footer { text-align: right; font-size: 11px; color: #9ca3af;
+                    padding: 12px 24px; background: #f4f6f9; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span class="logo">OpenEvidence</span>
+    <a href="campaigns_summary.html" class="topbar-cta">Campaign Summary</a>
+  </div>
+  <section class="hero">
+    <h1>Peer Intelligence Profiles</h1>
+    <p>Personalised clinical demand intelligence, generated from publicly observable
+       specialty patterns. No private data used.</p>
+  </section>
+  <div class="notice">
+    <div class="notice-inner">
+      <strong>Privacy notice:</strong> All profiles use public guideline publications,
+      publicly observable clinical discussion patterns, and training-era practice norms.
+      No private data, EHR records, or personal clinical records are used.
+      Personalisation is probabilistic and inferential only.
+    </div>
+  </div>
+  <div class="content">
+    <div class="specialty-group">
+  <h2 class="specialty-heading" style="color:#dc2626">Cardiology</h2>
+  <div class="doctor-grid"><a class="doctor-card" href="doctor_pages/Cardiology/6a251dc1.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#dc2626">
+  <div class="dc-avatar" style="background:#fef2f2;color:#dc2626">ML</div>
+  <div class="dc-name">Dr. Michael L.</div>
+  <div class="dc-meta">Cardiology &nbsp;·&nbsp; 2000s</div>
+  <div class="dc-meta" style="font-size:11px">Cleveland Clinic Lerner College of Medicin…</div>
+  <div style="margin-top:6px"><span class='dc-tag'>ACC members</span><span class='dc-tag'>AHA members</span><span class='dc-tag'>Fellowship alumni</span></div>
+</a><a class="doctor-card" href="doctor_pages/Cardiology/1fcd682e.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#dc2626">
+  <div class="dc-avatar" style="background:#fef2f2;color:#dc2626">ER</div>
+  <div class="dc-name">Dr. Elena R.</div>
+  <div class="dc-meta">Cardiology &nbsp;·&nbsp; 2010s</div>
+  <div class="dc-meta" style="font-size:11px">Harvard Medical School / Brigham and Women…</div>
+  <div style="margin-top:6px"><span class='dc-tag'>ACC members</span><span class='dc-tag'>Heart Rhythm Society</span><span class='dc-tag'>Co-authors in field</span></div>
+</a><a class="doctor-card" href="doctor_pages/Cardiology/9aef86f4.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#dc2626">
+  <div class="dc-avatar" style="background:#fef2f2;color:#dc2626">DC</div>
+  <div class="dc-name">Dr. David C.</div>
+  <div class="dc-meta">Cardiology &nbsp;·&nbsp; 2015–2020</div>
+  <div class="dc-meta" style="font-size:11px">Stanford University School of Medicine</div>
+  <div style="margin-top:6px"><span class='dc-tag'>AHA members</span><span class='dc-tag'>Fellowship alumni</span><span class='dc-tag'>Residency peers</span></div>
+</a></div>
+</div><div class="specialty-group">
+  <h2 class="specialty-heading" style="color:#d97706">Emergency Medicine</h2>
+  <div class="doctor-grid"><a class="doctor-card" href="doctor_pages/Emergency_Medicine/f688cce4.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#d97706">
+  <div class="dc-avatar" style="background:#fffbeb;color:#d97706">MW</div>
+  <div class="dc-name">Dr. Marcus W.</div>
+  <div class="dc-meta">Emergency Medicine &nbsp;·&nbsp; 2000s</div>
+  <div class="dc-meta" style="font-size:11px">Harvard Medical School / Massachusetts Gen…</div>
+  <div style="margin-top:6px"><span class='dc-tag'>ACEP members</span><span class='dc-tag'>EM residency alumni</span><span class='dc-tag'>Intensivist network</span></div>
+</a><a class="doctor-card" href="doctor_pages/Emergency_Medicine/092d2e6b.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#d97706">
+  <div class="dc-avatar" style="background:#fffbeb;color:#d97706">LA</div>
+  <div class="dc-name">Dr. Leila A.</div>
+  <div class="dc-meta">Emergency Medicine &nbsp;·&nbsp; 2010s</div>
+  <div class="dc-meta" style="font-size:11px">University of Cincinnati College of Medici…</div>
+  <div style="margin-top:6px"><span class='dc-tag'>ACEP members</span><span class='dc-tag'>EM residency alumni</span><span class='dc-tag'>SAEM members</span></div>
+</a><a class="doctor-card" href="doctor_pages/Emergency_Medicine/29ba0419.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#d97706">
+  <div class="dc-avatar" style="background:#fffbeb;color:#d97706">OB</div>
+  <div class="dc-name">Dr. Omar B.</div>
+  <div class="dc-meta">Emergency Medicine &nbsp;·&nbsp; 2015–2020</div>
+  <div class="dc-meta" style="font-size:11px">UCSF School of Medicine</div>
+  <div style="margin-top:6px"><span class='dc-tag'>ACEP members</span><span class='dc-tag'>Residency peers</span><span class='dc-tag'>EM network</span></div>
+</a></div>
+</div><div class="specialty-group">
+  <h2 class="specialty-heading" style="color:#2563eb">Internal Medicine</h2>
+  <div class="doctor-grid"><a class="doctor-card" href="doctor_pages/Internal_Medicine/43eedb7b.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#2563eb">
+  <div class="dc-avatar" style="background:#eff6ff;color:#2563eb">SM</div>
+  <div class="dc-name">Dr. Sarah M.</div>
+  <div class="dc-meta">Internal Medicine &nbsp;·&nbsp; 2000s</div>
+  <div class="dc-meta" style="font-size:11px">Johns Hopkins University School of Medicin…</div>
+  <div style="margin-top:6px"><span class='dc-tag'>SGIM members</span><span class='dc-tag'>Hospitalist network</span><span class='dc-tag'>Residency peers</span></div>
+</a><a class="doctor-card" href="doctor_pages/Internal_Medicine/3a27ee03.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#2563eb">
+  <div class="dc-avatar" style="background:#eff6ff;color:#2563eb">JT</div>
+  <div class="dc-name">Dr. James T.</div>
+  <div class="dc-meta">Internal Medicine &nbsp;·&nbsp; 2010s</div>
+  <div class="dc-meta" style="font-size:11px">University of Pennsylvania Perelman SOM</div>
+  <div style="margin-top:6px"><span class='dc-tag'>ACP members</span><span class='dc-tag'>Residency peers</span><span class='dc-tag'>GIM network</span></div>
+</a><a class="doctor-card" href="doctor_pages/Internal_Medicine/29f23167.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#2563eb">
+  <div class="dc-avatar" style="background:#eff6ff;color:#2563eb">PK</div>
+  <div class="dc-name">Dr. Priya K.</div>
+  <div class="dc-meta">Internal Medicine &nbsp;·&nbsp; 2015–2020</div>
+  <div class="dc-meta" style="font-size:11px">UCSF School of Medicine</div>
+  <div style="margin-top:6px"><span class='dc-tag'>Hospitalist network</span><span class='dc-tag'>SGIM members</span><span class='dc-tag'>Co-authors in field</span></div>
+</a></div>
+</div><div class="specialty-group">
+  <h2 class="specialty-heading" style="color:#7c3aed">Oncology</h2>
+  <div class="doctor-grid"><a class="doctor-card" href="doctor_pages/Oncology/10bc7643.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#7c3aed">
+  <div class="dc-avatar" style="background:#f5f3ff;color:#7c3aed">JH</div>
+  <div class="dc-name">Dr. Jessica H.</div>
+  <div class="dc-meta">Oncology &nbsp;·&nbsp; 2000s</div>
+  <div class="dc-meta" style="font-size:11px">Dana-Farber / Harvard Medical School</div>
+  <div style="margin-top:6px"><span class='dc-tag'>ASCO members</span><span class='dc-tag'>Tumor board peers</span><span class='dc-tag'>Fellowship alumni</span></div>
+</a><a class="doctor-card" href="doctor_pages/Oncology/d45dc5cf.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#7c3aed">
+  <div class="dc-avatar" style="background:#f5f3ff;color:#7c3aed">AN</div>
+  <div class="dc-name">Dr. Andrew N.</div>
+  <div class="dc-meta">Oncology &nbsp;·&nbsp; 2010s</div>
+  <div class="dc-meta" style="font-size:11px">MD Anderson Cancer Center / UTHealth</div>
+  <div style="margin-top:6px"><span class='dc-tag'>ASCO members</span><span class='dc-tag'>NCCN committee</span><span class='dc-tag'>Co-authors in field</span></div>
+</a><a class="doctor-card" href="doctor_pages/Oncology/9213653f.html?utm_source=index&utm_campaign=peer_intelligence&utm_medium=web"
+   style="border-top-color:#7c3aed">
+  <div class="dc-avatar" style="background:#f5f3ff;color:#7c3aed">SV</div>
+  <div class="dc-name">Dr. Sofia V.</div>
+  <div class="dc-meta">Oncology &nbsp;·&nbsp; 2015–2020</div>
+  <div class="dc-meta" style="font-size:11px">Memorial Sloan Kettering / Weill Cornell M…</div>
+  <div style="margin-top:6px"><span class='dc-tag'>ASCO members</span><span class='dc-tag'>Tumor board peers</span><span class='dc-tag'>Fellowship alumni</span></div>
+</a></div>
+</div>
+  </div>
+  <p class="page-footer">Generated 2026-02-24 21:06 · OpenEvidence GTM Intelligence</p>
+  <img src="http://127.0.0.1:8787/track.gif?event_type=page_view&page_id=6a992d55&utm_source=direct"
+       width="1" height="1" style="position:absolute;left:-9999px" alt="" aria-hidden="true">
+</body>
+</html>

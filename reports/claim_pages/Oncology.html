@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oncology · OpenEvidence Early Access</title>
+  <style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f4f6f9; color: #1a1a2e; line-height: 1.6;
+}
+.topbar {
+  background: #0f1f40; color: #fff; padding: 14px 32px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.logo { font-size: 16px; font-weight: 700; letter-spacing: .03em; color: #7ecfff; }
+.topbar-cta {
+  background: #7c3aed; color: #fff; border: none; padding: 8px 18px;
+  border-radius: 6px; font-size: 13px; font-weight: 600; text-decoration: none;
+}
+.topbar-cta:hover { opacity: .9; }
+.hero {
+  background: linear-gradient(140deg, #0f1f40 0%, #1a3a6e 100%);
+  color: #fff; padding: 60px 32px 52px; text-align: center;
+}
+.hero .eyebrow {
+  font-size: 11px; font-weight: 700; letter-spacing: .14em;
+  text-transform: uppercase; color: #7ecfff; margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: clamp(26px,4vw,42px); font-weight: 800;
+  line-height: 1.15; margin-bottom: 18px;
+}
+.hero .accent { color: #7c3aed; }
+.hero p {
+  max-width: 660px; margin: 0 auto 32px; font-size: 17px;
+  color: #c8d9f0; line-height: 1.75;
+}
+.hero-cta {
+  display: inline-block; background: #7c3aed; color: #fff; padding: 15px 36px;
+  border-radius: 8px; font-size: 16px; font-weight: 700; text-decoration: none;
+  transition: opacity .15s, transform .1s;
+}
+.hero-cta:hover { opacity: .9; transform: translateY(-1px); }
+.stats-bar {
+  background: #fff; border-bottom: 1px solid #e5e7eb; padding: 16px 32px;
+  display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;
+}
+.stat { text-align: center; }
+.stat-n   { font-size: 24px; font-weight: 800; color: #7c3aed; }
+.stat-lbl { font-size: 12px; color: #6b7280; font-weight: 500; }
+.content  { max-width: 860px; margin: 0 auto; padding: 44px 24px 80px; }
+.section-heading {
+  font-size: 14px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .1em; color: #6b7280; margin-bottom: 24px;
+}
+.cluster-card {
+  background: #fff; border-radius: 14px; padding: 26px 30px;
+  margin-bottom: 28px; box-shadow: 0 1px 6px rgba(0,0,0,.06);
+  border-left: 5px solid #7c3aed;
+}
+.card-top {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  gap: 14px; margin-bottom: 14px;
+}
+.card-top h3 { font-size: 18px; font-weight: 700; color: #0f1f40; line-height: 1.3; }
+.n-badge {
+  background: #f5f3ff; color: #7c3aed; font-size: 12px; font-weight: 700;
+  padding: 4px 12px; border-radius: 999px; white-space: nowrap; flex-shrink: 0;
+}
+.keywords { margin-bottom: 14px; }
+.kw {
+  display: inline-block; background: #f1f5f9; color: #475569; font-size: 12px;
+  font-weight: 500; padding: 4px 11px; border-radius: 999px; margin: 0 5px 5px 0;
+}
+.insight {
+  font-size: 14px; color: #4b5563; line-height: 1.7; margin-bottom: 18px;
+  padding: 14px 16px; background: #f8fafc; border-radius: 8px;
+  border-left: 3px solid #7c3aed;
+}
+.qlabel {
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .08em; color: #9ca3af; margin-bottom: 4px;
+}
+.qlabel-sub {
+  font-size: 11px; color: #b0b8c4; font-weight: 400;
+  margin-bottom: 12px; margin-top: 0; line-height: 1.5;
+}
+.featured-q {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  gap: 12px; padding: 9px 0; border-top: 1px solid #f3f4f6;
+}
+.featured-q-text {
+  font-size: 14px; color: #374151; font-style: italic; flex: 1; font-weight: 500;
+}
+.featured-q-src {
+  font-size: 11px; color: #9ca3af; white-space: nowrap; padding-top: 2px;
+}
+.signal-stack {
+  font-size: 11px; color: #94a3b8; line-height: 1.6;
+  margin: 8px 0 12px; padding: 6px 0;
+  border-top: 1px dashed #e9ecef;
+}
+.also-asked { margin-top: 4px; border-top: 1px solid #f3f4f6; padding-top: 10px; }
+.also-asked-label {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .09em; color: #9ca3af; margin-bottom: 7px;
+}
+.also-asked ul { list-style: none; padding: 0; margin: 0; }
+.also-asked li {
+  font-size: 13px; color: #6b7280; padding: 3px 0 3px 14px;
+  position: relative; line-height: 1.5;
+}
+.also-asked li::before {
+  content: "·"; position: absolute; left: 0; color: #7c3aed; font-weight: 700;
+}
+.grounded-src {
+  background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 8px;
+  padding: 10px 14px; margin: 10px 0 6px; font-size: 12px;
+}
+.grounded-label {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .08em; color: #0369a1;
+}
+.grounded-name { font-size: 12px; color: #0f172a; font-weight: 600; margin-left: 4px; }
+.grounded-excerpt {
+  font-size: 12px; color: #475569; font-style: italic; line-height: 1.6;
+  margin: 6px 0 4px 8px; padding-left: 8px; border-left: 2px solid #7dd3fc;
+}
+.grounded-ref {
+  font-size: 11px; color: #0284c7; text-decoration: none;
+  display: inline-block; margin-top: 4px;
+}
+.grounded-ref:hover { text-decoration: underline; }
+.q-row {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  gap: 12px; padding: 9px 0; border-top: 1px solid #f3f4f6;
+}
+.q-text { font-size: 14px; color: #374151; font-style: italic; flex: 1; }
+.q-src  { font-size: 11px; color: #9ca3af; white-space: nowrap; padding-top: 2px; }
+.footer-cta {
+  background: #0f1f40; color: #fff; text-align: center; padding: 56px 32px 48px;
+}
+.footer-cta h2 { font-size: 28px; font-weight: 800; margin-bottom: 14px; }
+.footer-cta p  {
+  color: #c8d9f0; font-size: 16px; line-height: 1.7; margin-bottom: 28px;
+  max-width: 560px; margin-left: auto; margin-right: auto;
+}
+.cta-btn {
+  display: inline-block; background: #7c3aed; color: #fff; padding: 16px 40px;
+  border-radius: 10px; font-size: 17px; font-weight: 700; text-decoration: none;
+}
+.cta-btn:hover { opacity: .9; }
+.cta-note { color: #64748b; font-size: 13px; margin-top: 16px; }
+.sources-list {
+  text-align: center; font-size: 12px; color: #6b7280;
+  padding: 8px 32px 12px; background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  line-height: 1.6;
+}
+.sources-list-label { font-weight: 600; color: #374151; margin-right: 4px; }
+.page-footer {
+  text-align: right; font-size: 11px; color: #9ca3af;
+  padding: 12px 24px; background: #f4f6f9;
+}</style>
+</head>
+<body>
+  <div class="topbar">
+    <span class="logo">OpenEvidence</span>
+    <a href="#claim" class="topbar-cta">Request Early Access</a>
+  </div>
+  <section class="hero">
+    <p class="eyebrow">Oncology · Demand Intelligence</p>
+    <h1>The questions your <span class="accent">Oncology</span><br>
+        colleagues can't answer fast enough.</h1>
+    <p>Oncology treatment decisions are increasingly complex — immunotherapy toxicities, rapidly shifting sequencing options, ctDNA surveillance, biomarker-driven protocols that change quarter to quarter. The clusters below reflect where practising oncologists need better real-time support, and where we're building it.</p>
+    <a href="#claim" class="hero-cta">Claim your profile / Request early access →</a>
+  </section>
+  <div class="stats-bar"><div class='stat'><div class='stat-n'>4</div><div class='stat-lbl'>Uncertainty Clusters</div></div><div class='stat'><div class='stat-n'>29</div><div class='stat-lbl'>Documented Questions</div></div><div class='stat'><div class='stat-n'>2</div><div class='stat-lbl'>Sources present (dataset)</div></div><div class='stat'><div class='stat-n'>2</div><div class='stat-lbl'>Signal types</div></div></div>
+  <p class='sources-list'><span class='sources-list-label'>Sources in this page's dataset:</span> ASCO/CAP (reported by The ASCO Post) · Physician Forums</p>
+  <div class="content">
+    <p class="section-heading">Top clinical uncertainty clusters — Oncology</p>
+        <div class="cluster-card">
+      <div class="card-top">
+        <h3>Cancer Screening Cessation in Advanced Disease & Limited Life Expectancy</h3>
+        <span class="n-badge">12 questions</span>
+      </div>
+      <div class="keywords"><span class='kw'>cancer screening</span><span class='kw'>immunotherapy progression</span><span class='kw'>sequencing immunotherapy</span><span class='kw'>incidental pulmonary</span><span class='kw'>pulmonary embolism</span><span class='kw'>life expectancy</span><span class='kw'>limited life</span></div>
+      <div class="insight">Oncology clinicians are generating consistent demand around "cancer screening", "immunotherapy progression", "sequencing immunotherapy" — 12 documented questions pointing to the same recurring friction. The core evidence gap: evidence-based criteria for stopping routine screening, individualising by prognosis, and shared decision-making frameworks. While general guidelines exist, they rarely provide the bedside granularity needed for individual patient decisions — particularly for edge cases and rapidly evolving trial landscapes. A real-time evidence platform positioned to synthesise current data at the point of care would directly address this demand, reducing the time between clinical question and confident decision.</div>
+      <p class="qlabel">Representative Clinician Questions</p>
+      <p class="qlabel-sub">Pattern identified from multiple clinician-signal sources (example shown below).</p>
+      <div class='grounded-src'><span class='grounded-label'>Grounded excerpt source:</span><span class='grounded-name'> Physician Forums (forum)</span><blockquote class='grounded-excerpt'></blockquote></div><div class='featured-q'><span class='featured-q-text'>"What is the optimal sequencing of immunotherapy after progression on first-line treatment?"</span><span class='featured-q-src'>Example source: Physician Forum</span></div>
+      <p class="signal-stack">Signal sources considered: Physician forums (public threads) · Residency teaching files · Grand rounds cases · Guideline footnotes (USPSTF / ACC / AHA / ASCO) · Fellowship review questions</p>
+      <div class='also-asked'><p class='also-asked-label'>Also frequently asked</p><ul><li>Patients be switched from immunotherapy to targeted therapy after progression?</li><li>Routine cancer screening be discontinued in patients with advanced malignancy?</li><li>Stop cancer screening in patients with limited life expectancy?</li></ul></div>
+    </div>    <div class="cluster-card">
+      <div class="card-top">
+        <h3>ctDNA Testing: Clinical Utility, Surveillance & Patient Counselling</h3>
+        <span class="n-badge">9 questions</span>
+      </div>
+      <div class="keywords"><span class='kw'>ctdna limitations</span><span class='kw'>early stage</span><span class='kw'>evidence insufficient</span><span class='kw'>limitations early</span><span class='kw'>monitoring screening</span><span class='kw'>screening evidence</span><span class='kw'>stage monitoring</span></div>
+      <div class="insight">Oncology clinicians are generating consistent demand around "ctdna limitations", "early stage", "evidence insufficient" — 9 documented questions pointing to the same recurring friction. The core evidence gap: clinical utility in the absence of radiographic disease, integration into surveillance strategies, and counselling on false positives/negatives. While general guidelines exist, they rarely provide the bedside granularity needed for individual patient decisions — particularly for edge cases and rapidly evolving trial landscapes. A real-time evidence platform positioned to synthesise current data at the point of care would directly address this demand, reducing the time between clinical question and confident decision.</div>
+      <p class="qlabel">Representative Clinician Questions</p>
+      <p class="qlabel-sub">Pattern identified from multiple clinician-signal sources (example shown below).</p>
+      <div class='grounded-src'><span class='grounded-label'>Grounded excerpt source:</span><span class='grounded-name'> ASCO/CAP (reported by The ASCO Post) (review)</span><blockquote class='grounded-excerpt'>There is no evidence of clinical utility and little evidence of clinical validity of ctDNA assays in early-stage cancer, treatment monitoring, or residual disease detection. There…</blockquote><a class='grounded-ref' href='https://ascopost.com/News/58628' target='_blank' rel='noopener'>→ source</a></div><div class='featured-q'><span class='featured-q-text'>"How do you decide on ctDNA limitations early-stage monitoring screening evidence insufficient when systematic-review evidence is mixed or supports conditional recommendations only?"</span><span class='featured-q-src'>Example source: Reliable</span></div>
+      <p class="signal-stack">Signal sources considered: Physician forums (public threads) · Residency teaching files · Grand rounds cases · Guideline footnotes (USPSTF / ACC / AHA / ASCO) · Fellowship review questions</p>
+      <div class='also-asked'><p class='also-asked-label'>Also frequently asked</p><ul><li>CtDNA limitations early-stage monitoring screening evidence insufficient indicated based on subgroup…</li><li>Which patient subgroups demonstrate the strongest net benefit from ctDNA limitations early-stage monitoring…</li><li>Current evidence for ctDNA limitations early-stage monitoring screening evidence insufficient based on…</li></ul></div>
+    </div>    <div class="cluster-card">
+      <div class="card-top">
+        <h3>Immune-Related Adverse Events: Management, Taper & Safe Rechallenge</h3>
+        <span class="n-badge">5 questions</span>
+      </div>
+      <div class="keywords"><span class='kw'>immune related</span><span class='kw'>related colitis</span><span class='kw'>checkpoint inhibitors</span><span class='kw'>colitis checkpoint</span><span class='kw'>manage immune</span><span class='kw'>immune mediated</span><span class='kw'>immunotherapy immune</span></div>
+      <div class="insight">Oncology clinicians are generating consistent demand around "immune related", "related colitis", "checkpoint inhibitors" — 5 documented questions pointing to the same recurring friction. The core evidence gap: steroid taper strategies for immune-related colitis, safe rechallenge after irAE resolution, and managing toxicity without compromising cancer control. While general guidelines exist, they rarely provide the bedside granularity needed for individual patient decisions — particularly for edge cases and rapidly evolving trial landscapes. A real-time evidence platform positioned to synthesise current data at the point of care would directly address this demand, reducing the time between clinical question and confident decision.</div>
+      <p class="qlabel">Representative Clinician Questions</p>
+      <p class="qlabel-sub">Pattern identified from multiple clinician-signal sources (example shown below).</p>
+      <div class='grounded-src'><span class='grounded-label'>Grounded excerpt source:</span><span class='grounded-name'> Physician Forums (forum)</span><blockquote class='grounded-excerpt'></blockquote></div><div class='featured-q'><span class='featured-q-text'>"How should grade 2 immune-related colitis be managed without compromising cancer control?"</span><span class='featured-q-src'>Example source: Physician Forum</span></div>
+      <p class="signal-stack">Signal sources considered: Physician forums (public threads) · Residency teaching files · Grand rounds cases · Guideline footnotes (USPSTF / ACC / AHA / ASCO) · Fellowship review questions</p>
+      <div class='also-asked'><p class='also-asked-label'>Also frequently asked</p><ul><li>CtDNA results influence surveillance strategies after curative treatment?</li><li>What steroid taper strategies minimize recurrence of immune-related colitis?</li><li>It safe to resume immunotherapy after immune-mediated colitis?</li></ul></div>
+    </div>    <div class="cluster-card">
+      <div class="card-top">
+        <h3>ctDNA Testing: Clinical Utility, Surveillance & Patient Counselling</h3>
+        <span class="n-badge">3 questions</span>
+      </div>
+      <div class="keywords"><span class='kw'>counsel patients</span><span class='kw'>ctdna testing</span><span class='kw'>means clinically</span><span class='kw'>patients ctdna</span><span class='kw'>testing means</span><span class='kw'>ctdna assays</span><span class='kw'>false positives</span></div>
+      <div class="insight">Oncology clinicians are generating consistent demand around "counsel patients", "ctdna testing", "means clinically" — 3 documented questions pointing to the same recurring friction. The core evidence gap: clinical utility in the absence of radiographic disease, integration into surveillance strategies, and counselling on false positives/negatives. While general guidelines exist, they rarely provide the bedside granularity needed for individual patient decisions — particularly for edge cases and rapidly evolving trial landscapes. A real-time evidence platform positioned to synthesise current data at the point of care would directly address this demand, reducing the time between clinical question and confident decision.</div>
+      <p class="qlabel">Representative Clinician Questions</p>
+      <p class="qlabel-sub">Pattern identified from multiple clinician-signal sources (example shown below).</p>
+      <div class='grounded-src'><span class='grounded-label'>Grounded excerpt source:</span><span class='grounded-name'> Physician Forums (forum)</span><blockquote class='grounded-excerpt'></blockquote></div><div class='featured-q'><span class='featured-q-text'>"What is the clinical utility of ctDNA testing in the absence of radiographic disease?"</span><span class='featured-q-src'>Example source: Physician Forum</span></div>
+      <p class="signal-stack">Signal sources considered: Physician forums (public threads) · Residency teaching files · Grand rounds cases · Guideline footnotes (USPSTF / ACC / AHA / ASCO) · Fellowship review questions</p>
+      <div class='also-asked'><p class='also-asked-label'>Also frequently asked</p><ul><li>Counsel patients on false positives and negatives with ctDNA assays?</li><li>Counsel patients on ctDNA testing and what it means clinically?</li></ul></div>
+    </div>
+  </div>
+  <section class="footer-cta" id="claim">
+    <h2>Help build the platform you actually need.</h2>
+    <p>OpenEvidence is inviting a select group of Oncology physicians to shape<br>
+       our product before we open broadly. Early access. No spam. No commitment.</p>
+    <a href="#claim" class="cta-btn">Claim your profile / Request early access</a>
+    <p class="cta-note">For practising physicians only · Your information is never sold or shared.</p>
+  </section>
+  <p class="page-footer">Generated 2026-02-24 21:06 · OpenEvidence GTM Intelligence</p>
+<!-- ── OpenEvidence GTM Tracking ──────────────────────────────── -->
+<img src="http://127.0.0.1:8787/track.gif?event_type=page_view&page_id=edb8af22&doctor_id="
+     width="1" height="1" style="position:absolute;left:-9999px;top:-9999px"
+     alt="" aria-hidden="true">
+
+<!-- Claim modal ─────────────────────────────────────────────────── -->
+<div id="oe-overlay" aria-modal="true" role="dialog"
+     style="display:none;position:fixed;inset:0;
+            background:rgba(15,31,64,.6);z-index:9999;
+            align-items:center;justify-content:center;padding:16px">
+  <div style="background:#fff;border-radius:16px;padding:32px;max-width:420px;
+              width:100%;box-shadow:0 12px 48px rgba(0,0,0,.22);position:relative">
+    <button id="oe-close" aria-label="Close"
+            style="position:absolute;top:14px;right:16px;background:none;border:none;
+                   font-size:22px;cursor:pointer;color:#9ca3af;line-height:1">&#x2715;</button>
+    <h3 style="font-size:18px;font-weight:700;color:#0f1f40;margin:0 0 6px">
+      Claim your profile</h3>
+    <p style="font-size:13px;color:#6b7280;margin:0 0 20px;line-height:1.55">
+      Get personalised evidence updates for your specialty.
+      No spam. No commitment.<br>
+      <span style="font-size:11px;color:#9ca3af">
+        Personalisation uses publicly observable specialty patterns only.
+      </span>
+    </p>
+    <div id="oe-form-wrap">
+      <input id="oe-email" type="email" required
+             placeholder="your@email.com (required)"
+             style="width:100%;padding:10px 14px;border:1.5px solid #e5e7eb;
+                    border-radius:8px;font-size:14px;margin-bottom:10px;
+                    box-sizing:border-box;outline:none">
+      <input id="oe-name" type="text"
+             placeholder="Name (optional)"
+             style="width:100%;padding:10px 14px;border:1.5px solid #e5e7eb;
+                    border-radius:8px;font-size:14px;margin-bottom:10px;
+                    box-sizing:border-box;outline:none">
+      <input id="oe-inst" type="text"
+             placeholder="Institution (optional)"
+             style="width:100%;padding:10px 14px;border:1.5px solid #e5e7eb;
+                    border-radius:8px;font-size:14px;margin-bottom:16px;
+                    box-sizing:border-box;outline:none">
+      <button id="oe-submit"
+              style="width:100%;padding:12px;background:#7c3aed;color:#fff;
+                     border:none;border-radius:8px;font-size:15px;font-weight:700;
+                     cursor:pointer">
+        Claim my profile &#x2192;
+      </button>
+      <p id="oe-err"
+         style="color:#dc2626;font-size:12px;margin-top:8px;display:none"></p>
+    </div>
+    <div id="oe-success"
+         style="display:none;text-align:center;padding:8px 0">
+      <div style="font-size:40px;margin-bottom:12px">&#x2713;</div>
+      <p style="font-weight:700;font-size:16px;color:#0f1f40;margin-bottom:8px">
+        Profile claimed!</p>
+      <p style="font-size:13px;color:#6b7280;margin-bottom:4px">
+        Your intent score: <strong id="oe-score-val"
+          style="color:#7c3aed">&#x2014;</strong> / 10
+      </p>
+      <p style="font-size:11px;color:#9ca3af;margin-bottom:16px">
+        Score reflects publicly observable engagement signals only.
+      </p>
+      <a id="oe-invite-link"
+         href="reports/doctor_index.html?utm_source=referral&amp;utm_medium=web"
+         style="font-size:13px;font-weight:600;color:#7c3aed;text-decoration:none">
+        Invite a colleague &#x2192;
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var SERVER   = 'http://127.0.0.1:8787';
+  var DOC_ID   = '';
+  var PAGE_ID  = 'edb8af22';
+  var SPECIALTY = 'Oncology';
+
+  function getUTM(key) {
+    try { return new URLSearchParams(location.search).get(key) || ''; }
+    catch(e) { return ''; }
+  }
+
+  function trackEvent(type, extra) {
+    var url = SERVER + '/track.gif'
+      + '?event_type=' + encodeURIComponent(type)
+      + '&page_id='    + encodeURIComponent(PAGE_ID)
+      + '&doctor_id='  + encodeURIComponent(DOC_ID)
+      + '&utm_source=' + encodeURIComponent(getUTM('utm_source'))
+      + '&utm_campaign='+ encodeURIComponent(getUTM('utm_campaign'))
+      + '&utm_medium=' + encodeURIComponent(getUTM('utm_medium'))
+      + (extra ? '&' + extra : '');
+    new Image().src = url;
+  }
+
+  function openModal() {
+    trackEvent('cta_click');
+    var overlay = document.getElementById('oe-overlay');
+    if (overlay) overlay.style.display = 'flex';
+  }
+  window.openClaimModal = openModal;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // Wire all CTA elements to open the modal
+    document.querySelectorAll('.cta-btn, .topbar-cta, .hero-cta').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.preventDefault();
+        openModal();
+      });
+    });
+
+    var closeBtn = document.getElementById('oe-close');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function () {
+        document.getElementById('oe-overlay').style.display = 'none';
+      });
+    }
+
+    // Close on backdrop click
+    var overlay = document.getElementById('oe-overlay');
+    if (overlay) {
+      overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) overlay.style.display = 'none';
+      });
+    }
+  });
+
+  // Submit handler
+  document.addEventListener('DOMContentLoaded', function () {
+    var btn = document.getElementById('oe-submit');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var email = (document.getElementById('oe-email').value || '').trim();
+      var name  = (document.getElementById('oe-name').value  || '').trim();
+      var inst  = (document.getElementById('oe-inst').value  || '').trim();
+      var errEl = document.getElementById('oe-err');
+
+      if (!email || email.indexOf('@') < 1) {
+        errEl.textContent = 'Please enter a valid email address.';
+        errEl.style.display = 'block';
+        return;
+      }
+      errEl.style.display = 'none';
+      btn.textContent = 'Submitting…';
+      btn.disabled = true;
+
+      fetch(SERVER + '/claim', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          doctor_id:   DOC_ID,
+          email:       email,
+          name:        name,
+          institution: inst,
+          specialty:   SPECIALTY,
+          source:      getUTM('utm_source') || 'web',
+          campaign:    getUTM('utm_campaign') || ''
+        })
+      })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (data.ok) {
+          document.getElementById('oe-form-wrap').style.display = 'none';
+          document.getElementById('oe-success').style.display   = 'block';
+          var sv = document.getElementById('oe-score-val');
+          if (sv) sv.textContent = data.intent_score;
+          var il = document.getElementById('oe-invite-link');
+          if (il && data.next_url)
+            il.href = data.next_url + '&invited_by=' + encodeURIComponent(DOC_ID);
+          // Notify A/B layer of conversion
+          if (typeof window._trackExpClaim === 'function') window._trackExpClaim();
+        } else {
+          errEl.textContent = data.error || 'Something went wrong. Try again.';
+          errEl.style.display = 'block';
+          btn.textContent = 'Claim my profile →';
+          btn.disabled = false;
+        }
+      })
+      .catch(function () {
+        errEl.innerHTML = 'Tracking server offline. Email us: '
+          + '<a href="mailto:early@openevidence.com"'
+          + ' style="color:#7c3aed">early@openevidence.com</a>';
+        errEl.style.display = 'block';
+        btn.textContent = 'Claim my profile →';
+        btn.disabled = false;
+      });
+    });
+  });
+})();
+</script>
+<!-- ── / OpenEvidence GTM Tracking ─────────────────────────────── -->
+<!-- ── OpenEvidence A/B Testing ──────────────────────────────── -->
+<script>
+(function () {
+  'use strict';
+  var SERVER     = 'http://127.0.0.1:8787';
+  var PAGE_ID    = 'edb8af22';
+  var DOC_ID     = '';
+  var EXPERIMENTS = [{"id": "claim_page_cta_v1", "selectors": [".cta-btn"], "mode": "textContent", "variants": {"A": "Claim your profile / Request early access", "B": "Join clinicians already mapping evidence gaps →"}}];
+
+  var _abVariants = {};
+  window._abVariants = _abVariants;
+
+  function _px(url) { new Image().src = url; }
+
+  function trackExpEvent(type, expId, variant) {
+    _px(SERVER + '/track.gif'
+      + '?event_type='    + encodeURIComponent(type)
+      + '&experiment_id=' + encodeURIComponent(expId)
+      + '&variant='       + encodeURIComponent(variant)
+      + '&page_id='       + encodeURIComponent(PAGE_ID)
+      + '&doctor_id='     + encodeURIComponent(DOC_ID));
+  }
+
+  function applyVariant(exp, variant) {
+    var text = exp.variants[variant];
+    if (text === undefined || text === null) return;
+    exp.selectors.forEach(function (sel) {
+      document.querySelectorAll(sel).forEach(function (el) {
+        if (exp.mode === 'innerHTML') {
+          el.innerHTML = text;
+        } else {
+          el.textContent = text;
+        }
+        // Tag element so click handlers can read which variant was shown
+        el.setAttribute('data-ab-exp',     expId);
+        el.setAttribute('data-ab-variant', variant);
+      });
+    });
+  }
+
+  function initExperiment(exp) {
+    var expId = exp.id;
+    var url = SERVER + '/assign_variant'
+      + '?experiment_id=' + encodeURIComponent(expId)
+      + '&page_id='       + encodeURIComponent(PAGE_ID)
+      + '&doctor_id='     + encodeURIComponent(DOC_ID);
+
+    fetch(url, { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var v = data.variant || 'A';
+        _abVariants[expId] = v;
+        applyVariant(exp, v);
+        trackExpEvent('experiment_view', expId, v);
+
+        // Wire per-experiment click tracking onto CTA elements
+        document.querySelectorAll('.cta-btn, .topbar-cta, .hero-cta').forEach(function (el) {
+          el.addEventListener('click', function () {
+            trackExpEvent('experiment_click', expId, v);
+          });
+        });
+      })
+      .catch(function () {
+        // Server offline — keep variant A (default HTML content)
+        _abVariants[expId] = 'A';
+      });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    EXPERIMENTS.forEach(initExperiment);
+  });
+
+  // Called by tracking.py on successful claim submission
+  window._trackExpClaim = function () {
+    Object.keys(_abVariants).forEach(function (expId) {
+      trackExpEvent('experiment_claim', expId, _abVariants[expId]);
+    });
+  };
+}());
+</script>
+<!-- ── / OpenEvidence A/B Testing ────────────────────────────── -->
+</body>
+</html>

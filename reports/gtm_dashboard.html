@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenEvidence · GTM Dashboard</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+           background: #f4f6f9; color: #1a1a2e; }
+    .topbar { background: #0f1f40; color: #fff; padding: 14px 32px;
+               display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-size: 16px; font-weight: 700; letter-spacing: .03em; color: #7ecfff; }
+    .topbar-links a { color: #94a3b8; font-size: 13px; text-decoration: none; margin-left: 20px; }
+    .topbar-links a:hover { color: #fff; }
+    .hero { background: linear-gradient(140deg, #0f1f40 0%, #1a3a6e 100%);
+             color: #fff; padding: 36px 32px 32px; }
+    .hero h1 { font-size: 22px; font-weight: 800; margin-bottom: 4px; }
+    .hero p  { color: #94a3b8; font-size: 13px; }
+    .main { max-width: 1080px; margin: 0 auto; padding: 28px 24px 80px; }
+    .section { margin-bottom: 40px; }
+    .section-title { font-size: 13px; font-weight: 700; text-transform: uppercase;
+                      letter-spacing: .09em; color: #6b7280; margin-bottom: 16px;
+                      padding-bottom: 8px; border-bottom: 1px solid #e5e7eb; }
+    .metric-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    @media (max-width: 640px) { .metric-grid { grid-template-columns: 1fr; } }
+    .metric-card { background: #fff; border-radius: 12px; padding: 20px 24px;
+                    box-shadow: 0 1px 6px rgba(0,0,0,.06); border-top: 3px solid #2563eb; }
+    .metric-n   { font-size: 36px; font-weight: 800; color: #2563eb; line-height: 1.1; }
+    .metric-lbl { font-size: 13px; color: #374151; font-weight: 600; margin-top: 4px; }
+    .metric-sub { font-size: 12px; color: #9ca3af; margin-top: 2px; }
+    .data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .data-table th { background: #f8fafc; text-align: left; padding: 10px 14px;
+                      font-size: 11px; font-weight: 700; text-transform: uppercase;
+                      letter-spacing: .07em; color: #6b7280; border-bottom: 2px solid #e5e7eb; }
+    .data-table td { padding: 10px 14px; border-bottom: 1px solid #f3f4f6;
+                      vertical-align: middle; }
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table tbody tr:hover { background: #f8fafc; }
+    .spec-badge { display: inline-block; font-size: 11px; font-weight: 600;
+                   padding: 2px 8px; border-radius: 999px; }
+    .empty-state { color: #9ca3af; font-size: 13px; font-style: italic;
+                    padding: 20px 0; }
+    .day-chart { display: flex; align-items: flex-end; gap: 6px; height: 100px;
+                  padding: 8px 0; }
+    .day-bar-wrap { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+    .day-bar { width: 20px; background: #2563eb; border-radius: 3px 3px 0 0;
+                min-height: 4px; }
+    .day-label { font-size: 9px; color: #9ca3af; }
+    code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+    .page-footer { text-align: right; font-size: 11px; color: #9ca3af;
+                    padding: 12px 24px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span class="logo">OpenEvidence GTM</span>
+    <div class="topbar-links">
+      <a href="doctor_index.html">Doctor Index</a>
+      <a href="campaigns_doctor_summary.html">Campaigns</a>
+      <a href="ab_testing_summary.html">A/B Tests</a>
+    </div>
+  </div>
+  <div class="hero">
+    <h1>GTM Dashboard</h1>
+    <p>Funnel metrics &amp; lead intelligence · Generated 2026-02-24 21:06 · Source: gtm.db</p>
+  </div>
+  <div class="main">
+
+    
+
+    <div class="section">
+      <p class="section-title">Funnel Overview</p>
+      <div class="metric-grid">
+  <div class="metric-card">
+    <div class="metric-n">3</div>
+    <div class="metric-lbl">Page Views</div>
+  </div>
+  <div class="metric-card">
+    <div class="metric-n">1</div>
+    <div class="metric-lbl">CTA Clicks</div>
+    <div class="metric-sub">CTR 33.3%</div>
+  </div>
+  <div class="metric-card" style="border-color:#059669">
+    <div class="metric-n" style="color:#059669">0</div>
+    <div class="metric-lbl">Leads Captured</div>
+    <div class="metric-sub">CVR 0.0%</div>
+  </div>
+</div>
+    </div>
+
+    <div class="section">
+      <p class="section-title">Event Activity (Last 14 Days)</p>
+      <div class="day-chart"><div class="day-bar-wrap" title="2026-02-25: 4 events"><div class="day-bar" style="height:80px"></div><div class="day-label">02-25</div></div></div>
+    </div>
+
+    <div class="section">
+      <p class="section-title">Conversion by Specialty</p>
+      <table class="data-table">
+  <thead><tr>
+    <th>Specialty</th><th>Unique Viewers</th>
+    <th>Claims</th><th>CVR</th>
+  </tr></thead>
+  <tbody><tr>
+  <td><span class="spec-badge" style="background:#7c3aed20;color:#7c3aed">Oncology</span></td>
+  <td style="width:200px">1<br><div style="background:#f1f5f9;border-radius:4px;height:8px;width:180px;margin-top:4px"><div style="background:#7c3aed;border-radius:4px;height:8px;width:100.0%"></div></div></td>
+  <td>0</td>
+  <td>0.0%</td>
+</tr><tr>
+  <td><span class="spec-badge" style="background:#6b728020;color:#6b7280"></span></td>
+  <td style="width:200px">0<br><div style="background:#f1f5f9;border-radius:4px;height:8px;width:180px;margin-top:4px"><div style="background:#6b7280;border-radius:4px;height:8px;width:0.0%"></div></div></td>
+  <td>0</td>
+  <td>0%</td>
+</tr></tbody>
+</table>
+    </div>
+
+    <div class="section">
+      <p class="section-title">Top UTM Campaigns</p>
+      <table class="data-table">
+  <thead><tr><th>Campaign</th><th>Events</th></tr></thead>
+  <tbody><tr><td>peer_intelligence</td><td>1<div style="background:#f1f5f9;border-radius:4px;height:8px;width:180px;margin-top:4px"><div style="background:#2563eb;border-radius:4px;height:8px;width:100.0%"></div></div></td></tr></tbody>
+</table>
+    </div>
+
+    <div class="section">
+      <p class="section-title">Recent Leads</p>
+      <p class='empty-state'>No leads yet — submit a claim form to generate the first lead.</p>
+    </div>
+
+    <div class="section">
+      <p class="section-title">A/B Test Performance</p>
+      <table class="data-table">
+  <thead><tr>
+    <th>Experiment</th><th>Target</th><th>CTR / CVR</th>
+    <th>Impressions</th><th>Status</th>
+  </tr></thead>
+  <tbody><tr><td style='font-size:12px'><code>claim_page_cta_v1</code></td><td style='font-size:12px'>cta text</td><td>A: 0.0% CTR / 0.0% CVR<br>   B: 0.0% CTR / 0.0% CVR</td><td>A: 0 &nbsp; B: 0</td><td><span style="background:#fef9c3;color:#854d0e;font-size:10px;font-weight:700;padding:2px 7px;border-radius:999px">RUNNING</span></td></tr><tr><td style='font-size:12px'><code>doctor_headline_v1</code></td><td style='font-size:12px'>hero headline</td><td>A: 0.0% CTR / 0.0% CVR<br>   B: 0.0% CTR / 0.0% CVR</td><td>A: 0 &nbsp; B: 0</td><td><span style="background:#fef9c3;color:#854d0e;font-size:10px;font-weight:700;padding:2px 7px;border-radius:999px">RUNNING</span></td></tr><tr><td style='font-size:12px'><code>claim_cta_v1</code></td><td style='font-size:12px'>cta text</td><td>A: 0.0% CTR / 0.0% CVR<br>   B: 0.0% CTR / 0.0% CVR</td><td>A: 0 &nbsp; B: 0</td><td><span style="background:#fef9c3;color:#854d0e;font-size:10px;font-weight:700;padding:2px 7px;border-radius:999px">RUNNING</span></td></tr></tbody>
+</table>
+<p style="font-size:12px;color:#9ca3af;margin-top:10px">
+  Full report: <a href="ab_testing_summary.html" style="color:#2563eb">ab_testing_summary.html</a>
+</p>
+    </div>
+
+  </div>
+  <p class="page-footer">
+    OpenEvidence GTM Intelligence · Internal use only · 2026-02-24 21:06
+  </p>
+</body>
+</html>

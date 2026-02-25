@@ -1,0 +1,493 @@
+{
+  "generated_at": "2026-02-24 21:06",
+  "n_questions": 128,
+  "n_clusters": 8,
+  "clusters": [
+    {
+      "cluster_id": 4,
+      "title": "Primary Prevention, Aspirin & Statin Deprescribing",
+      "domain": "primary_prevention",
+      "domain_gap": "net-benefit thresholds for aspirin in borderline-risk patients, evidence for statin deprescribing in frail older adults, and limitations of population-level risk scores in individual patients",
+      "domain_value": "deliver continuously updated synthesis on aspirin thresholds, deprescribing decision aids, and risk calculator validation data to guide individualized preventive care",
+      "keywords": [
+        "primary prevention",
+        "75 evidence",
+        "age 75",
+        "prevention age",
+        "statin primary"
+      ],
+      "top_specialties": [
+        "Internal Medicine",
+        "Cardiology",
+        "Emergency Medicine"
+      ],
+      "n_questions": 27,
+      "insight": "Internal Medicine and Cardiology physicians are generating consistent demand around \"primary prevention\", \"75 evidence\", \"age 75\" — 27 documented questions pointing to the same recurring friction. The core evidence gap: net-benefit thresholds for aspirin in borderline-risk patients, evidence for statin deprescribing in frail older adults, and limitations of population-level risk scores in individual patients. While population-level guidelines exist, they rarely provide the granularity clinicians need at the bedside — particularly for edge cases, patients with comorbidities, and rapidly evolving trial landscapes. A real-time clinical evidence platform positioned to deliver continuously updated synthesis on aspirin thresholds, deprescribing decision aids, and risk calculator validation data to guide individualized preventive care would address this demand directly, shortening the time between clinical question and confident decision.",
+      "examples": [
+        {
+          "question_text": "How long should anticoagulation be continued after an unprovoked DVT?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "Do I need aspirin for primary prevention in a 55-year-old with elevated risk?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "What is the best approach to resistant hypertension after 3 meds?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "When is it appropriate to deprescribe statins in older adults?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "How aggressively should LDL be lowered in very high-risk patients who cannot tolerate statins?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "Is there a lower LDL threshold beyond which additional lowering has diminishing returns?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "What is the safest initial agent for AFib with RVR in shock?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "title": "Anticoagulation Duration & Agent Selection in VTE",
+      "domain": "anticoagulation_vte",
+      "domain_gap": "duration of therapy after unprovoked events, bleeding-versus-recurrence trade-offs, and DOAC selection across varying renal function",
+      "domain_value": "synthesize extended-anticoagulation trial data, DOAC head-to-head evidence, and validated bleeding-risk scores at the moment of clinical decision-making",
+      "keywords": [
+        "atrial fibrillation",
+        "counsel patients",
+        "elevated lp",
+        "fibrillation rvr",
+        "manage atrial"
+      ],
+      "top_specialties": [
+        "Cardiology",
+        "Emergency Medicine",
+        "Oncology"
+      ],
+      "n_questions": 22,
+      "insight": "Cardiology and Emergency Medicine physicians are generating consistent demand around \"atrial fibrillation\", \"counsel patients\", \"elevated lp\" — 22 documented questions pointing to the same recurring friction. The core evidence gap: duration of therapy after unprovoked events, bleeding-versus-recurrence trade-offs, and DOAC selection across varying renal function. While population-level guidelines exist, they rarely provide the granularity clinicians need at the bedside — particularly for edge cases, patients with comorbidities, and rapidly evolving trial landscapes. A real-time clinical evidence platform positioned to synthesize extended-anticoagulation trial data, DOAC head-to-head evidence, and validated bleeding-risk scores at the moment of clinical decision-making would address this demand directly, shortening the time between clinical question and confident decision.",
+      "examples": [
+        {
+          "question_text": "How long should dual antiplatelet therapy continue after PCI in high-bleed-risk patients?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should elevated Lp(a) change management today?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "How do you adjust anticoagulation dosing in AFib patients with fluctuating renal function?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "Is warfarin preferred over DOACs in advanced CKD with atrial fibrillation?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "How do you manage atrial fibrillation with RVR in hypotensive patients?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "When is CT indicated after minor head trauma on anticoagulants?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "What is the safest approach to PE evaluation in pregnant patients with nondiagnostic ultrasound?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "When is V/Q scanning preferred over CT angiography in pregnant patients?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "What is the best sequencing of immunotherapy after progression in metastatic melanoma?",
+          "specialty": "Oncology",
+          "source": "forum"
+        },
+        {
+          "question_text": "How do you counsel patients on ctDNA testing and what it means clinically?",
+          "specialty": "Oncology",
+          "source": "forum"
+        },
+        {
+          "question_text": "What is the optimal sequencing of immunotherapy after progression on first-line treatment?",
+          "specialty": "Oncology",
+          "source": "forum"
+        },
+        {
+          "question_text": "When should patients be switched from immunotherapy to targeted therapy after progression?",
+          "specialty": "Oncology",
+          "source": "forum"
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "title": "Chest Pain Triage & High-Sensitivity Troponin Algorithms",
+      "domain": "chest_pain_troponin",
+      "domain_gap": "clinically meaningful delta thresholds, troponin interpretation in CKD and non-cardiac illness, and which validated hs-troponin pathway best supports safe low-risk discharge",
+      "domain_value": "map HEART, ESC 0/1h and 0/2h protocols to patient-specific risk factors and surface evidence on incidental elevation in the non-ACS setting",
+      "keywords": [
+        "chest pain",
+        "hs troponin",
+        "delta timing",
+        "heart score",
+        "pain rule"
+      ],
+      "top_specialties": [
+        "Emergency Medicine",
+        "Internal Medicine"
+      ],
+      "n_questions": 19,
+      "insight": "Emergency Medicine and Internal Medicine physicians are generating consistent demand around \"chest pain\", \"hs troponin\", \"delta timing\" — 19 documented questions pointing to the same recurring friction. The core evidence gap: clinically meaningful delta thresholds, troponin interpretation in CKD and non-cardiac illness, and which validated hs-troponin pathway best supports safe low-risk discharge. While population-level guidelines exist, they rarely provide the granularity clinicians need at the bedside — particularly for edge cases, patients with comorbidities, and rapidly evolving trial landscapes. A real-time clinical evidence platform positioned to map HEART, ESC 0/1h and 0/2h protocols to patient-specific risk factors and surface evidence on incidental elevation in the non-ACS setting would address this demand directly, shortening the time between clinical question and confident decision.",
+      "examples": [
+        {
+          "question_text": "How do you rule out PE safely in pregnancy?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "What is the best strategy for chest pain workup with high-sensitivity troponin?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should borderline high-sensitivity troponin values be interpreted in chest pain workups?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "When can patients with low-risk chest pain be safely discharged after hs-troponin testing?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should chronic low-level troponin elevation be interpreted in patients with CKD?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "When does troponin elevation represent myocardial injury versus demand ischemia?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should incidental troponin elevations be managed in hospitalized patients without chest pain?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        }
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "title": "SGLT2 Inhibitors & CKD Pharmacotherapy",
+      "domain": "ckd_sglt2",
+      "domain_gap": "SGLT2 initiation thresholds in non-diabetic CKD, eGFR cutoffs for renal protection, and early initiation evidence with preserved eGFR",
+      "domain_value": "provide real-time summaries of DAPA-CKD, CREDENCE, and subsequent trials with patient-specific dosing thresholds and initiation criteria",
+      "keywords": [
+        "ctdna limitations",
+        "early stage",
+        "limitations early",
+        "monitoring screening",
+        "screening evidence"
+      ],
+      "top_specialties": [
+        "Oncology",
+        "Internal Medicine",
+        "Cardiology"
+      ],
+      "n_questions": 19,
+      "insight": "Oncology and Internal Medicine physicians are generating consistent demand around \"ctdna limitations\", \"early stage\", \"limitations early\" — 19 documented questions pointing to the same recurring friction. The core evidence gap: SGLT2 initiation thresholds in non-diabetic CKD, eGFR cutoffs for renal protection, and early initiation evidence with preserved eGFR. While population-level guidelines exist, they rarely provide the granularity clinicians need at the bedside — particularly for edge cases, patients with comorbidities, and rapidly evolving trial landscapes. A real-time clinical evidence platform positioned to provide real-time summaries of DAPA-CKD, CREDENCE, and subsequent trials with patient-specific dosing thresholds and initiation criteria would address this demand directly, shortening the time between clinical question and confident decision.",
+      "examples": [
+        {
+          "question_text": "How do you individualize screening decisions in patients with limited life expectancy?",
+          "specialty": "Oncology",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should ctDNA results influence surveillance strategies after curative treatment?",
+          "specialty": "Oncology",
+          "source": "forum"
+        },
+        {
+          "question_text": "What is the clinical utility of ctDNA testing in the absence of radiographic disease?",
+          "specialty": "Oncology",
+          "source": "forum"
+        },
+        {
+          "question_text": "What is the current evidence for ctDNA limitations early-stage monitoring screening evidence insufficient in the context of systematic review findings?",
+          "specialty": "Oncology",
+          "source": "reliable"
+        },
+        {
+          "question_text": "What is the evidence for treating subclinical hypothyroidism?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "What is the evidence for SGLT2 inhibitors in non-diabetic CKD patients?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "At what stage of CKD should SGLT2 inhibitors be initiated for renal protection?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "How do you choose anticoagulation in AFib with CKD stage 4?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "What factors favor stopping DAPT early after drug-eluting stent placement?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "Is there evidence that lowering Lp(a) improves cardiovascular outcomes?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "title": "Lipid Management, Novel Risk Markers & Statin Alternatives",
+      "domain": "lipids_prevention",
+      "domain_gap": "LDL targets in very-high-risk statin-intolerant patients, clinical utility of Lp(a) and CAC scoring, and when PCSK9 inhibitors provide meaningful outcome benefit",
+      "domain_value": "surface the latest guidance on non-statin therapies, Lp(a) risk modification, and CAC-based decision thresholds from major cardiology societies",
+      "keywords": [
+        "calcium statin",
+        "decision uncertain",
+        "statin decision",
+        "use coronary",
+        "coronary calcium"
+      ],
+      "top_specialties": [
+        "Cardiology"
+      ],
+      "n_questions": 12,
+      "insight": "Cardiology physicians are generating consistent demand around \"calcium statin\", \"decision uncertain\", \"statin decision\" — 12 documented questions pointing to the same recurring friction. The core evidence gap: LDL targets in very-high-risk statin-intolerant patients, clinical utility of Lp(a) and CAC scoring, and when PCSK9 inhibitors provide meaningful outcome benefit. While population-level guidelines exist, they rarely provide the granularity clinicians need at the bedside — particularly for edge cases, patients with comorbidities, and rapidly evolving trial landscapes. A real-time clinical evidence platform positioned to surface the latest guidance on non-statin therapies, Lp(a) risk modification, and CAC-based decision thresholds from major cardiology societies would address this demand directly, shortening the time between clinical question and confident decision.",
+      "examples": [
+        {
+          "question_text": "When should when to use coronary calcium when statin decision uncertain be considered in patients where current guidelines acknowledge insufficient evidence?",
+          "specialty": "Cardiology",
+          "source": "reliable"
+        },
+        {
+          "question_text": "In which patients does the evidence support when to use coronary calcium when statin decision uncertain, given guideline-noted uncertainty?",
+          "specialty": "Cardiology",
+          "source": "reliable"
+        },
+        {
+          "question_text": "What is the evidence base for when to use coronary calcium when statin decision uncertain in clinical scenarios flagged as evidence gaps by current guidelines?",
+          "specialty": "Cardiology",
+          "source": "reliable"
+        },
+        {
+          "question_text": "How do you decide between when to use coronary calcium when statin decision uncertain options when guideline guidance is conditional or explicitly limited?",
+          "specialty": "Cardiology",
+          "source": "reliable"
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "title": "Cancer Screening Cessation & ctDNA Clinical Utility in Active Malignancy",
+      "domain": "cancer_surveillance",
+      "domain_gap": "evidence-based criteria for stopping routine screening in patients with advanced malignancy, clinical utility of ctDNA in the absence of radiographic disease, and counseling on liquid biopsy limitations",
+      "domain_value": "surface screening cessation thresholds, ctDNA sensitivity and specificity data, and shared decision-making frameworks for complex surveillance scenarios",
+      "keywords": [
+        "immune related",
+        "related colitis",
+        "cancer screening",
+        "pulmonary embolism",
+        "incidental pulmonary"
+      ],
+      "top_specialties": [
+        "Oncology",
+        "Internal Medicine",
+        "Emergency Medicine"
+      ],
+      "n_questions": 12,
+      "insight": "Oncology and Internal Medicine physicians are generating consistent demand around \"immune related\", \"related colitis\", \"cancer screening\" — 12 documented questions pointing to the same recurring friction. The core evidence gap: evidence-based criteria for stopping routine screening in patients with advanced malignancy, clinical utility of ctDNA in the absence of radiographic disease, and counseling on liquid biopsy limitations. While population-level guidelines exist, they rarely provide the granularity clinicians need at the bedside — particularly for edge cases, patients with comorbidities, and rapidly evolving trial landscapes. A real-time clinical evidence platform positioned to surface screening cessation thresholds, ctDNA sensitivity and specificity data, and shared decision-making frameworks for complex surveillance scenarios would address this demand directly, shortening the time between clinical question and confident decision.",
+      "examples": [
+        {
+          "question_text": "How do you manage immune-related colitis from checkpoint inhibitors?",
+          "specialty": "Oncology",
+          "source": "forum"
+        },
+        {
+          "question_text": "When is it appropriate to stop cancer screening in patients with limited life expectancy?",
+          "specialty": "Oncology",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should incidental pulmonary embolism be treated in active cancer?",
+          "specialty": "Oncology",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should grade 2 immune-related colitis be managed without compromising cancer control?",
+          "specialty": "Oncology",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should asymptomatic bacteriuria be managed in elderly patients?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "When is electrical cardioversion preferred over pharmacologic rate control in unstable AFib?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        }
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "title": "Anticoagulation Duration & Agent Selection in VTE",
+      "domain": "anticoagulation_vte",
+      "domain_gap": "duration of therapy after unprovoked events, bleeding-versus-recurrence trade-offs, and DOAC selection across varying renal function",
+      "domain_value": "synthesize extended-anticoagulation trial data, DOAC head-to-head evidence, and validated bleeding-risk scores at the moment of clinical decision-making",
+      "keywords": [
+        "calcium scoring",
+        "risk patients",
+        "bleeding risk",
+        "does coronary",
+        "risk calculators"
+      ],
+      "top_specialties": [
+        "Cardiology",
+        "Internal Medicine",
+        "Emergency Medicine"
+      ],
+      "n_questions": 10,
+      "insight": "Cardiology and Internal Medicine physicians are generating consistent demand around \"calcium scoring\", \"risk patients\", \"bleeding risk\" — 10 documented questions pointing to the same recurring friction. The core evidence gap: duration of therapy after unprovoked events, bleeding-versus-recurrence trade-offs, and DOAC selection across varying renal function. While population-level guidelines exist, they rarely provide the granularity clinicians need at the bedside — particularly for edge cases, patients with comorbidities, and rapidly evolving trial landscapes. A real-time clinical evidence platform positioned to synthesize extended-anticoagulation trial data, DOAC head-to-head evidence, and validated bleeding-risk scores at the moment of clinical decision-making would address this demand directly, shortening the time between clinical question and confident decision.",
+      "examples": [
+        {
+          "question_text": "What is the role of coronary calcium scoring in risk stratification?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "How do you manage LDL targets in very high risk patients with statin intolerance?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "Does coronary calcium scoring meaningfully change management in intermediate-risk patients?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should CAC scores be interpreted in younger patients with multiple risk factors?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        },
+        {
+          "question_text": "Should extended anticoagulation be considered after a first unprovoked DVT if bleeding risk is low?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should ASCVD risk calculators be used in borderline-risk patients for aspirin decisions?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "How do you balance radiation exposure versus missed PE risk in pregnancy?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "Does anticoagulant type affect post-head-injury imaging decisions?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        }
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "title": "SGLT2 Inhibitors & CKD Pharmacotherapy in CKD",
+      "domain": "ckd_sglt2",
+      "domain_gap": "SGLT2 initiation thresholds in non-diabetic CKD, eGFR cutoffs for renal protection, and early initiation evidence with preserved eGFR",
+      "domain_value": "provide real-time summaries of DAPA-CKD, CREDENCE, and subsequent trials with patient-specific dosing thresholds and initiation criteria",
+      "keywords": [
+        "inhibitors started",
+        "suspected sepsis",
+        "started ckd",
+        "ckd patients",
+        "sglt2 inhibitors"
+      ],
+      "top_specialties": [
+        "Internal Medicine",
+        "Emergency Medicine",
+        "Cardiology"
+      ],
+      "n_questions": 7,
+      "insight": "Internal Medicine and Emergency Medicine physicians are generating consistent demand around \"inhibitors started\", \"suspected sepsis\", \"started ckd\" — 7 documented questions pointing to the same recurring friction. The core evidence gap: SGLT2 initiation thresholds in non-diabetic CKD, eGFR cutoffs for renal protection, and early initiation evidence with preserved eGFR. While population-level guidelines exist, they rarely provide the granularity clinicians need at the bedside — particularly for edge cases, patients with comorbidities, and rapidly evolving trial landscapes. A real-time clinical evidence platform positioned to provide real-time summaries of DAPA-CKD, CREDENCE, and subsequent trials with patient-specific dosing thresholds and initiation criteria would address this demand directly, shortening the time between clinical question and confident decision.",
+      "examples": [
+        {
+          "question_text": "When should SGLT2 inhibitors be started in CKD patients without diabetes?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "How should mildly elevated troponin be interpreted in sepsis or critical illness?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "Should SGLT2 inhibitors be started in CKD patients with preserved eGFR but significant albuminuria?",
+          "specialty": "Internal Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "When should antibiotics be started in suspected sepsis before cultures?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "Should antibiotics be initiated before lactate results return in suspected sepsis?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "How do you prioritize early antibiotics versus diagnostic certainty in sepsis?",
+          "specialty": "Emergency Medicine",
+          "source": "forum"
+        },
+        {
+          "question_text": "When should PCSK9 inhibitors be started in statin-intolerant patients?",
+          "specialty": "Cardiology",
+          "source": "forum"
+        }
+      ]
+    }
+  ]
+}

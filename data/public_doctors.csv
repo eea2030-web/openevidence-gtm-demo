@@ -1,0 +1,13 @@
+doctor_id,first_name,last_name_initial,specialty,training_institution,graduation_decade,research_exposure_flag,guideline_exposure_flag,network_overlap_tags
+43eedb7b,Sarah,M,Internal Medicine,Johns Hopkins University School of Medicine,2000s,true,true,SGIM members|Hospitalist network|Residency peers
+3a27ee03,James,T,Internal Medicine,University of Pennsylvania Perelman SOM,2010s,false,true,ACP members|Residency peers|GIM network
+29f23167,Priya,K,Internal Medicine,UCSF School of Medicine,2015–2020,true,true,Hospitalist network|SGIM members|Co-authors in field
+6a251dc1,Michael,L,Cardiology,Cleveland Clinic Lerner College of Medicine,2000s,true,true,ACC members|AHA members|Fellowship alumni
+1fcd682e,Elena,R,Cardiology,Harvard Medical School / Brigham and Women's Hospital,2010s,true,true,ACC members|Heart Rhythm Society|Co-authors in field
+9aef86f4,David,C,Cardiology,Stanford University School of Medicine,2015–2020,false,true,AHA members|Fellowship alumni|Residency peers
+f688cce4,Marcus,W,Emergency Medicine,Harvard Medical School / Massachusetts General Hospital,2000s,false,true,ACEP members|EM residency alumni|Intensivist network
+092d2e6b,Leila,A,Emergency Medicine,University of Cincinnati College of Medicine,2010s,true,true,ACEP members|EM residency alumni|SAEM members
+29ba0419,Omar,B,Emergency Medicine,UCSF School of Medicine,2015–2020,false,false,ACEP members|Residency peers|EM network
+10bc7643,Jessica,H,Oncology,Dana-Farber / Harvard Medical School,2000s,true,true,ASCO members|Tumor board peers|Fellowship alumni
+d45dc5cf,Andrew,N,Oncology,MD Anderson Cancer Center / UTHealth,2010s,true,true,ASCO members|NCCN committee|Co-authors in field
+9213653f,Sofia,V,Oncology,Memorial Sloan Kettering / Weill Cornell Medicine,2015–2020,false,true,ASCO members|Tumor board peers|Fellowship alumni

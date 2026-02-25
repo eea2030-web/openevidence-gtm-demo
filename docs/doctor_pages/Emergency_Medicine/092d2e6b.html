@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Leila A. · Emergency Medicine · OpenEvidence Peer Intelligence</title>
+  <style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f4f6f9; color: #1a1a2e; line-height: 1.6;
+}
+.topbar {
+  background: #0f1f40; color: #fff; padding: 14px 32px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.logo { font-size: 16px; font-weight: 700; letter-spacing: .03em; color: #7ecfff; }
+.topbar-label { font-size: 13px; color: #94a3b8; flex: 1; padding-left: 16px; }
+.topbar-cta {
+  background: #d97706; color: #fff; padding: 8px 18px;
+  border-radius: 6px; font-size: 13px; font-weight: 600; text-decoration: none;
+}
+.topbar-cta:hover { opacity: .9; }
+.hero {
+  background: linear-gradient(140deg, #0f1f40 0%, #1a3a6e 100%);
+  color: #fff; padding: 56px 32px 52px; text-align: center;
+}
+.hero .eyebrow {
+  font-size: 11px; font-weight: 700; letter-spacing: .14em;
+  text-transform: uppercase; color: #7ecfff; margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: clamp(22px,3.5vw,36px); font-weight: 800;
+  line-height: 1.2; margin-bottom: 16px;
+}
+.hero .hero-sub {
+  max-width: 600px; margin: 0 auto 28px;
+  font-size: 15px; color: #c8d9f0; line-height: 1.7;
+}
+.hero-cta {
+  display: inline-block; background: #d97706; color: #fff; padding: 13px 32px;
+  border-radius: 8px; font-size: 15px; font-weight: 700; text-decoration: none;
+}
+.hero-cta:hover { opacity: .9; }
+/* Profile card */
+.profile-wrap { max-width: 860px; margin: -28px auto 0; padding: 0 24px; position: relative; z-index: 1; }
+.profile-card {
+  background: #fff; border-radius: 14px; padding: 24px 28px;
+  box-shadow: 0 4px 24px rgba(0,0,0,.1);
+  display: flex; align-items: flex-start; gap: 20px;
+}
+.profile-avatar {
+  width: 60px; height: 60px; border-radius: 50%;
+  background: #fffbeb; color: #d97706; font-size: 20px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.profile-name { font-size: 20px; font-weight: 700; color: #0f1f40; margin-bottom: 4px; }
+.profile-meta { font-size: 13px; color: #6b7280; margin-bottom: 10px; line-height: 1.6; }
+.tag {
+  display: inline-block; font-size: 11px; font-weight: 600;
+  padding: 3px 10px; border-radius: 999px; margin: 2px 3px 2px 0;
+}
+.tag-specialty { background: #fffbeb; color: #d97706; }
+.tag-network   { background: #f1f5f9; color: #475569; }
+.tag-guideline { background: #f0fdf4; color: #166534; }
+/* Transparency block */
+.transparency { max-width: 860px; margin: 24px auto 0; padding: 0 24px; }
+.transparency-inner {
+  background: #fffbeb; border: 1px solid #fde68a;
+  border-radius: 10px; padding: 16px 20px;
+}
+.transparency-inner h4 {
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .09em; color: #b45309; margin-bottom: 8px;
+}
+.transparency-inner ul { list-style: none; padding: 0; margin: 0 0 8px; }
+.transparency-inner li {
+  font-size: 13px; color: #92400e;
+  padding: 2px 0 2px 16px; position: relative; line-height: 1.6;
+}
+.transparency-inner li::before { content: "•"; position: absolute; left: 0; }
+.trans-note {
+  font-size: 12px; font-weight: 700; color: #78350f; margin-top: 6px;
+  line-height: 1.5;
+}
+/* Content */
+.content { max-width: 860px; margin: 32px auto 0; padding: 0 24px 80px; }
+.content-section { margin-bottom: 40px; }
+.content-section > h2 {
+  font-size: 18px; font-weight: 700; color: #0f1f40; margin-bottom: 6px;
+}
+.section-sub {
+  font-size: 13px; color: #6b7280; margin-bottom: 18px; line-height: 1.6;
+}
+/* Bucket cards */
+.bucket-card {
+  background: #fff; border-radius: 12px; padding: 20px 24px;
+  margin-bottom: 16px; box-shadow: 0 1px 6px rgba(0,0,0,.05);
+  border-left: 4px solid #d97706;
+}
+.bucket-title { font-size: 15px; font-weight: 700; color: #0f1f40; margin-bottom: 12px; }
+.q-item {
+  font-size: 13px; color: #4b5563; font-style: italic;
+  padding: 6px 0; border-top: 1px solid #f3f4f6; line-height: 1.55;
+}
+.peer-note {
+  margin-top: 12px; padding: 10px 14px; background: #f8fafc;
+  border-radius: 6px; font-size: 12px; color: #6b7280;
+  border-left: 2px solid #d97706; line-height: 1.6;
+}
+/* Guideline card */
+.guideline-card {
+  background: #fff; border-radius: 12px; padding: 20px 24px;
+  box-shadow: 0 1px 6px rgba(0,0,0,.05); border-left: 4px solid #0369a1;
+}
+.guideline-source {
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .09em; color: #0369a1; margin-bottom: 8px;
+}
+.guideline-text {
+  font-size: 14px; color: #374151; line-height: 1.75;
+  border-left: 3px solid #bae6fd; padding-left: 12px; margin-top: 6px;
+}
+/* Topic tags */
+.topic-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.topic-tag {
+  background: #fffbeb; color: #d97706;
+  font-size: 13px; font-weight: 600; padding: 6px 16px; border-radius: 999px;
+}
+/* CTA */
+.cta-section {
+  background: #0f1f40; color: #fff; text-align: center; padding: 52px 32px 44px;
+}
+.cta-section h2 { font-size: 24px; font-weight: 800; margin-bottom: 12px; }
+.cta-section p {
+  color: #c8d9f0; font-size: 15px; max-width: 520px;
+  margin: 0 auto 24px; line-height: 1.7;
+}
+.cta-btn {
+  display: inline-block; background: #d97706; color: #fff;
+  padding: 15px 36px; border-radius: 10px; font-size: 16px; font-weight: 700;
+  text-decoration: none;
+}
+.cta-btn:hover { opacity: .9; }
+.cta-note { color: #64748b; font-size: 12px; margin-top: 14px; }
+.back-link { text-align: center; padding: 20px; font-size: 13px; }
+.back-link a { color: #6b7280; text-decoration: none; }
+.back-link a:hover { text-decoration: underline; }
+.page-footer {
+  text-align: right; font-size: 11px; color: #9ca3af;
+  padding: 12px 24px; background: #f4f6f9;
+}</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <span class="logo">OpenEvidence</span>
+    <span class="topbar-label">Emergency Medicine · Peer Intelligence</span>
+    <a href="#claim" class="topbar-cta">Claim your profile</a>
+  </div>
+
+  <section class="hero">
+    <p class="eyebrow">Emergency Medicine · Personalised Demand Intelligence</p>
+    <h1>Questions clinicians like you are asking —<br>
+        before the evidence updates again.</h1>
+    <p class="hero-sub">
+      Based on publicly observed specialty patterns, guideline gaps,
+      and training-era practice norms. No private data is used.
+    </p>
+    <a href="#claim" class="hero-cta">Claim your profile →</a>
+  </section>
+
+  <div class="profile-wrap">
+  <div class="profile-card">
+    <div class="profile-avatar">LA</div>
+    <div>
+      <div class="profile-name">Dr. Leila A.</div>
+      <div class="profile-meta"><strong>Emergency Medicine</strong> &nbsp;·&nbsp; Training: University of Cincinnati College of Medicine &nbsp;·&nbsp; Cohort: 2010s</div>
+      <div>
+        <span class="tag tag-specialty">Emergency Medicine</span>
+        <span class='tag tag-guideline'>ACEP</span><span class='tag tag-guideline'>Surviving Sepsis Campaign</span><span class='tag tag-guideline'>ACLS</span>
+        <span class='tag tag-network'>ACEP members</span><span class='tag tag-network'>EM residency alumni</span><span class='tag tag-network'>SAEM members</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <div class="transparency">
+  <div class="transparency-inner">
+    <h4>How this profile is generated</h4>
+    <ul>
+      <li>Public guideline publications (USPSTF / ACC / AHA / ASCO / NCCN)</li>
+      <li>Publicly viewable clinical discussion patterns (de-identified aggregation)</li>
+      <li>Training-era and specialty-cohort practice norms</li>
+      <li>Specialty-level question clustering from our clinical demand dataset</li>
+    </ul>
+    <p class="trans-note">
+      No private data, EHR records, non-public channel activity, or personal
+      clinical records are used. All personalisation is probabilistic inference
+      from publicly observable specialty patterns only.
+    </p>
+  </div>
+</div>
+
+  <div class="content">
+
+    <div class="content-section">
+      <h2>What peers in your network are struggling with</h2>
+      <p class="section-sub">
+        Uncertainty patterns from Emergency Medicine clinicians in your training cohort
+        and practice network — drawn from publicly observed clinical discussions
+        and de-identified question aggregation. Framed as observed patterns,
+        not as records of your activity.
+      </p>
+      <div class="bucket-card">
+  <div class="bucket-title">Sepsis Management</div>
+  <div class='q-item'>When should antibiotics be started in suspected sepsis before cultures?</div><div class='q-item'>Should antibiotics be initiated before lactate results return in suspected sepsis?</div><div class='q-item'>How do you prioritize early antibiotics versus diagnostic certainty in sepsis?</div><div class='q-item'>What evidence supports antibiotic timing thresholds in septic shock?</div>
+  <div class="peer-note">Clinicians like you — with Emergency Medicine backgrounds and research-active training at programs like University of Cincinnati College of Medicine — consistently generate questions in this domain. This pattern appears across publicly observed specialty discussions and de-identified question aggregation.</div>
+</div><div class="bucket-card">
+  <div class="bucket-title">AFib with RVR in ED</div>
+  <div class='q-item'>How do you manage atrial fibrillation with RVR in hypotensive patients?</div><div class='q-item'>How do you manage atrial fibrillation with RVR when patients are borderline hypotensive?</div><div class='q-item'>When is electrical cardioversion preferred over pharmacologic rate control in unstable AFib?</div><div class='q-item'>What is the safest initial agent for AFib with RVR in shock?</div>
+  <div class="peer-note">Clinicians like you — with Emergency Medicine backgrounds and research-active training at programs like University of Cincinnati College of Medicine — consistently generate questions in this domain. This pattern appears across publicly observed specialty discussions and de-identified question aggregation.</div>
+</div>
+    </div>
+
+    <div class="content-section">
+      <h2>Guideline gaps that affect decisions you make today</h2>
+      <p class="section-sub">
+        Areas where major guideline bodies (ACEP, Surviving Sepsis Campaign, ACLS)
+        have explicitly noted insufficient evidence or conditional recommendations.
+        Clinicians trained in your cohort and specialty commonly encounter
+        these gaps in routine practice.
+      </p>
+      <div class="guideline-card">
+  <div class="guideline-source">ACEP / Surviving Sepsis Campaign</div>
+  <div class="guideline-text">The Surviving Sepsis Campaign acknowledges ongoing uncertainty in initial fluid resuscitation volumes and early vasopressor timing. ACEP clinical policies on high-sensitivity troponin algorithms note multiple acceptable validated pathways without a single endorsed standard, leaving significant discretion to institutional protocol and individual training.</div>
+</div>
+    </div>
+
+    <div class="content-section">
+      <h2>Topics you are most likely to encounter this year</h2>
+      <p class="section-sub">
+        Based on publicly observed specialty-level decision patterns among
+        clinicians with similar training backgrounds and scope of practice.
+      </p>
+      <div class="topic-tags"><span class='topic-tag'>Sepsis Management</span><span class='topic-tag'>AFib with RVR in ED</span><span class='topic-tag'>Head Trauma & Anticoagulants</span><span class='topic-tag'>Chest Pain & Troponin</span></div>
+    </div>
+
+  </div>
+
+  <section class="cta-section" id="claim">
+    <h2>Claim your profile to personalise updates and alerts</h2>
+    <p>
+      Receive evidence updates tailored to the decisions clinicians like you
+      face most — built for practising Emergency Medicine physicians.
+    </p>
+    <a href="#claim" class="cta-btn">Claim your profile / Request early access</a>
+    <p class="cta-note">
+      For practising physicians only &nbsp;·&nbsp;
+      Personalisation based on publicly observable specialty patterns only &nbsp;·&nbsp;
+      No private data collected
+    </p>
+  </section>
+
+  <p class="back-link">
+    <a href="../../claim_pages/Emergency_Medicine.html">← Back to Emergency Medicine specialty overview</a>
+  </p>
+
+  <p class="page-footer">
+    Generated 2026-02-24 21:06 &nbsp;·&nbsp; OpenEvidence GTM Intelligence &nbsp;·&nbsp;
+    Personalisation is inference-only from publicly observable data
+  </p>
+
+<!-- ── OpenEvidence GTM Tracking ──────────────────────────────── -->
+<img src="http://127.0.0.1:8787/track.gif?event_type=page_view&page_id=14a4ecb1&doctor_id=092d2e6b"
+     width="1" height="1" style="position:absolute;left:-9999px;top:-9999px"
+     alt="" aria-hidden="true">
+
+<!-- Claim modal ─────────────────────────────────────────────────── -->
+<div id="oe-overlay" aria-modal="true" role="dialog"
+     style="display:none;position:fixed;inset:0;
+            background:rgba(15,31,64,.6);z-index:9999;
+            align-items:center;justify-content:center;padding:16px">
+  <div style="background:#fff;border-radius:16px;padding:32px;max-width:420px;
+              width:100%;box-shadow:0 12px 48px rgba(0,0,0,.22);position:relative">
+    <button id="oe-close" aria-label="Close"
+            style="position:absolute;top:14px;right:16px;background:none;border:none;
+                   font-size:22px;cursor:pointer;color:#9ca3af;line-height:1">&#x2715;</button>
+    <h3 style="font-size:18px;font-weight:700;color:#0f1f40;margin:0 0 6px">
+      Claim your profile</h3>
+    <p style="font-size:13px;color:#6b7280;margin:0 0 20px;line-height:1.55">
+      Get personalised evidence updates for your specialty.
+      No spam. No commitment.<br>
+      <span style="font-size:11px;color:#9ca3af">
+        Personalisation uses publicly observable specialty patterns only.
+      </span>
+    </p>
+    <div id="oe-form-wrap">
+      <input id="oe-email" type="email" required
+             placeholder="your@email.com (required)"
+             style="width:100%;padding:10px 14px;border:1.5px solid #e5e7eb;
+                    border-radius:8px;font-size:14px;margin-bottom:10px;
+                    box-sizing:border-box;outline:none">
+      <input id="oe-name" type="text"
+             placeholder="Name (optional)"
+             style="width:100%;padding:10px 14px;border:1.5px solid #e5e7eb;
+                    border-radius:8px;font-size:14px;margin-bottom:10px;
+                    box-sizing:border-box;outline:none">
+      <input id="oe-inst" type="text"
+             placeholder="Institution (optional)"
+             style="width:100%;padding:10px 14px;border:1.5px solid #e5e7eb;
+                    border-radius:8px;font-size:14px;margin-bottom:16px;
+                    box-sizing:border-box;outline:none">
+      <button id="oe-submit"
+              style="width:100%;padding:12px;background:#d97706;color:#fff;
+                     border:none;border-radius:8px;font-size:15px;font-weight:700;
+                     cursor:pointer">
+        Claim my profile &#x2192;
+      </button>
+      <p id="oe-err"
+         style="color:#dc2626;font-size:12px;margin-top:8px;display:none"></p>
+    </div>
+    <div id="oe-success"
+         style="display:none;text-align:center;padding:8px 0">
+      <div style="font-size:40px;margin-bottom:12px">&#x2713;</div>
+      <p style="font-weight:700;font-size:16px;color:#0f1f40;margin-bottom:8px">
+        Profile claimed!</p>
+      <p style="font-size:13px;color:#6b7280;margin-bottom:4px">
+        Your intent score: <strong id="oe-score-val"
+          style="color:#d97706">&#x2014;</strong> / 10
+      </p>
+      <p style="font-size:11px;color:#9ca3af;margin-bottom:16px">
+        Score reflects publicly observable engagement signals only.
+      </p>
+      <a id="oe-invite-link"
+         href="reports/doctor_index.html?utm_source=referral&amp;utm_medium=web"
+         style="font-size:13px;font-weight:600;color:#d97706;text-decoration:none">
+        Invite a colleague &#x2192;
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var SERVER   = 'http://127.0.0.1:8787';
+  var DOC_ID   = '092d2e6b';
+  var PAGE_ID  = '14a4ecb1';
+  var SPECIALTY = 'Emergency Medicine';
+
+  function getUTM(key) {
+    try { return new URLSearchParams(location.search).get(key) || ''; }
+    catch(e) { return ''; }
+  }
+
+  function trackEvent(type, extra) {
+    var url = SERVER + '/track.gif'
+      + '?event_type=' + encodeURIComponent(type)
+      + '&page_id='    + encodeURIComponent(PAGE_ID)
+      + '&doctor_id='  + encodeURIComponent(DOC_ID)
+      + '&utm_source=' + encodeURIComponent(getUTM('utm_source'))
+      + '&utm_campaign='+ encodeURIComponent(getUTM('utm_campaign'))
+      + '&utm_medium=' + encodeURIComponent(getUTM('utm_medium'))
+      + (extra ? '&' + extra : '');
+    new Image().src = url;
+  }
+
+  function openModal() {
+    trackEvent('cta_click');
+    var overlay = document.getElementById('oe-overlay');
+    if (overlay) overlay.style.display = 'flex';
+  }
+  window.openClaimModal = openModal;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // Wire all CTA elements to open the modal
+    document.querySelectorAll('.cta-btn, .topbar-cta, .hero-cta').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.preventDefault();
+        openModal();
+      });
+    });
+
+    var closeBtn = document.getElementById('oe-close');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function () {
+        document.getElementById('oe-overlay').style.display = 'none';
+      });
+    }
+
+    // Close on backdrop click
+    var overlay = document.getElementById('oe-overlay');
+    if (overlay) {
+      overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) overlay.style.display = 'none';
+      });
+    }
+  });
+
+  // Submit handler
+  document.addEventListener('DOMContentLoaded', function () {
+    var btn = document.getElementById('oe-submit');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var email = (document.getElementById('oe-email').value || '').trim();
+      var name  = (document.getElementById('oe-name').value  || '').trim();
+      var inst  = (document.getElementById('oe-inst').value  || '').trim();
+      var errEl = document.getElementById('oe-err');
+
+      if (!email || email.indexOf('@') < 1) {
+        errEl.textContent = 'Please enter a valid email address.';
+        errEl.style.display = 'block';
+        return;
+      }
+      errEl.style.display = 'none';
+      btn.textContent = 'Submitting…';
+      btn.disabled = true;
+
+      fetch(SERVER + '/claim', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          doctor_id:   DOC_ID,
+          email:       email,
+          name:        name,
+          institution: inst,
+          specialty:   SPECIALTY,
+          source:      getUTM('utm_source') || 'web',
+          campaign:    getUTM('utm_campaign') || ''
+        })
+      })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (data.ok) {
+          document.getElementById('oe-form-wrap').style.display = 'none';
+          document.getElementById('oe-success').style.display   = 'block';
+          var sv = document.getElementById('oe-score-val');
+          if (sv) sv.textContent = data.intent_score;
+          var il = document.getElementById('oe-invite-link');
+          if (il && data.next_url)
+            il.href = data.next_url + '&invited_by=' + encodeURIComponent(DOC_ID);
+          // Notify A/B layer of conversion
+          if (typeof window._trackExpClaim === 'function') window._trackExpClaim();
+        } else {
+          errEl.textContent = data.error || 'Something went wrong. Try again.';
+          errEl.style.display = 'block';
+          btn.textContent = 'Claim my profile →';
+          btn.disabled = false;
+        }
+      })
+      .catch(function () {
+        errEl.innerHTML = 'Tracking server offline. Email us: '
+          + '<a href="mailto:early@openevidence.com"'
+          + ' style="color:#d97706">early@openevidence.com</a>';
+        errEl.style.display = 'block';
+        btn.textContent = 'Claim my profile →';
+        btn.disabled = false;
+      });
+    });
+  });
+})();
+</script>
+<!-- ── / OpenEvidence GTM Tracking ─────────────────────────────── -->
+<!-- ── OpenEvidence A/B Testing ──────────────────────────────── -->
+<script>
+(function () {
+  'use strict';
+  var SERVER     = 'http://127.0.0.1:8787';
+  var PAGE_ID    = '14a4ecb1';
+  var DOC_ID     = '092d2e6b';
+  var EXPERIMENTS = [{"id": "doctor_headline_v1", "selectors": [".hero h1"], "mode": "innerHTML", "variants": {"A": "Questions clinicians like you are asking —<br>before the evidence updates again.", "B": "Peer clinicians are re-evaluating decisions you make every day."}}, {"id": "claim_cta_v1", "selectors": [".cta-btn"], "mode": "textContent", "variants": {"A": "Claim your profile / Request early access", "B": "See how peers are navigating this →"}}];
+
+  var _abVariants = {};
+  window._abVariants = _abVariants;
+
+  function _px(url) { new Image().src = url; }
+
+  function trackExpEvent(type, expId, variant) {
+    _px(SERVER + '/track.gif'
+      + '?event_type='    + encodeURIComponent(type)
+      + '&experiment_id=' + encodeURIComponent(expId)
+      + '&variant='       + encodeURIComponent(variant)
+      + '&page_id='       + encodeURIComponent(PAGE_ID)
+      + '&doctor_id='     + encodeURIComponent(DOC_ID));
+  }
+
+  function applyVariant(exp, variant) {
+    var text = exp.variants[variant];
+    if (text === undefined || text === null) return;
+    exp.selectors.forEach(function (sel) {
+      document.querySelectorAll(sel).forEach(function (el) {
+        if (exp.mode === 'innerHTML') {
+          el.innerHTML = text;
+        } else {
+          el.textContent = text;
+        }
+        // Tag element so click handlers can read which variant was shown
+        el.setAttribute('data-ab-exp',     expId);
+        el.setAttribute('data-ab-variant', variant);
+      });
+    });
+  }
+
+  function initExperiment(exp) {
+    var expId = exp.id;
+    var url = SERVER + '/assign_variant'
+      + '?experiment_id=' + encodeURIComponent(expId)
+      + '&page_id='       + encodeURIComponent(PAGE_ID)
+      + '&doctor_id='     + encodeURIComponent(DOC_ID);
+
+    fetch(url, { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var v = data.variant || 'A';
+        _abVariants[expId] = v;
+        applyVariant(exp, v);
+        trackExpEvent('experiment_view', expId, v);
+
+        // Wire per-experiment click tracking onto CTA elements
+        document.querySelectorAll('.cta-btn, .topbar-cta, .hero-cta').forEach(function (el) {
+          el.addEventListener('click', function () {
+            trackExpEvent('experiment_click', expId, v);
+          });
+        });
+      })
+      .catch(function () {
+        // Server offline — keep variant A (default HTML content)
+        _abVariants[expId] = 'A';
+      });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    EXPERIMENTS.forEach(initExperiment);
+  });
+
+  // Called by tracking.py on successful claim submission
+  window._trackExpClaim = function () {
+    Object.keys(_abVariants).forEach(function (expId) {
+      trackExpEvent('experiment_claim', expId, _abVariants[expId]);
+    });
+  };
+}());
+</script>
+<!-- ── / OpenEvidence A/B Testing ────────────────────────────── -->
+</body>
+</html>
